@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590281,
-  "topic": "Lessons from the US Air Force cloud breach on IAM and zero‑trust",
-  "category": "cloud computing",
-  "source": "discovery",
-  "sourceTitle": "US Air Force's cloud computing platform hacked",
-  "sourceUrl": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-  "sourceObjectId": "50666375",
-  "postText": "The Air Force cloud breach is a wake-up call for us all.\n\n- The attackers slipped in through a mis-configured S3 bucket that exposed internal APIs. Even a single public read permission can expose an entire control plane.\n\n  A quick audit of bucket policies would have flagged the public read flag instantly.\n\n- Once inside, they leveraged the default IAM roles to enumerate resources, showing how privilege-escalation remains a low-hanging fruit. The fallout wasn’t just data-it threatened mission-critical services.\n\n  They also harvested IAM credentials, allowing lateral movement across the Air Force’s cloud estate.\n\n- Our first defense should be strict zero-trust: enforce MFA, rotate keys, and prune unused roles daily. Tools like AWS IAM Access Analyzer automatically surface over-privileged permissions.\n\n  Regularly reviewing service control policies at the organization level prevents such drift.\n\n- Continuous monitoring matters. Enabling GuardDuty, VPC Flow Logs, and CloudTrail alerts can surface anomalous activity within minutes, buying precious response time.\n\n  Pairing these logs with automated response playbooks reduces mean-time-to-remediate dramatically.\n\n- Finally, treat IAM roles as secrets: store them in a vault, rotate them, and audit their usage with AWS Config rules. A disciplined secret-management process cuts the attack surface before a breach can even start.\n\nHow are you tightening your cloud security posture after recent high-profile breaches?\n\n#cloudsecurity\n#aws\n#devops\n#websecurity\n#infrastructure\n#ciso",
-  "imagePrompt": "**Central message**  \nA single mis‑configured S3 bucket and lax IAM permissions can expose an entire AWS cloud estate; adopting strict zero‑trust controls, continuous monitoring, and secret‑management for IAM roles is essential to prevent such breaches.\n\n**Specific technology / insight**  \n- AWS S3 bucket policy mis‑configuration (public read) exposing internal APIs  \n- Default AWS IAM roles and over‑privileged permissions used for privilege escalation  \n- Zero‑trust defenses: MFA, key rotation, role pruning  \n- AWS security services: IAM Access Analyzer, GuardDuty, VPC Flow Logs, CloudTrail, AWS Config, Secrets Manager/Vault  \n\n**Visual concept (50‑80 words)**  \nAn isometric scene centered on a realistic metallic AWS S3 bucket with its lid ajar, spilling a cascade of tiny binary packets toward a schematic control‑plane diagram. Beside it, a stack of IAM role cards shaped like key badges are being secured inside a heavy‑door vault labeled “Secrets Manager.” A vigilant guard holding an MFA token stands at a zero‑trust checkpoint, while floating icons—GuardDuty shield, CloudTrail log scroll, VPC flow‑line arrows—orbit the scene. Cool‑blue and slate gray dominate, with amber alert glows; soft directional lighting highlights the metallic surfaces. Style: detailed isometric technology illustration with an infographic‑ready layout.",
-  "draftMessageId": 139
+  "status": "idle",
+  "telegramOffset": 249590282,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
