@@ -32,7 +32,8 @@
     "50629936",
     "50670173",
     "50666375",
-    "50671606"
+    "50671606",
+    "50663039"
   ],
   "usedTopics": [
     "Privacy-focused AI model outperforms big players in PII detection",
@@ -68,6 +69,7 @@
     "using Brickie sandboxes to isolate dev work in AWS",
     "Trainium2 slashes ML training costs by 50% vs Nvidia H200",
     "Lessons from the US Air Force cloud breach on IAM and zero‑trust",
-    "Deep dive into Trainium3 inference microarchitecture and practical impact"
+    "Deep dive into Trainium3 inference microarchitecture and practical impact",
+    "Enterprise‑managed agentic access for AWS reduces credential sprawl"
   ]
 }
