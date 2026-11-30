@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590283,
-  "topic": "Enterprise‑managed agentic access for AWS reduces credential sprawl",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Secure Agentic Access to AWS with Enterprise-Managed Authorization",
-  "sourceUrl": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
-  "sourceObjectId": "50663039",
-  "postText": "Your AWS accounts need agentic access-no more static keys.\n\n- Agentic access swaps long-lived keys for short-lived, machine-issued credentials that act on behalf of services, not humans. It lets code request exactly the permissions it needs, when it needs them, and the permissions disappear minutes later.\n\n- With an enterprise-managed layer you define policies once in your identity provider and push them to AWS, so every team inherits the same guardrails and you keep a single source of truth.\n\n- The upside is less credential sprawl, clearer audit trails, and instant revocation when a breach is detected, which translates into lower risk and compliance headaches.\n\n- To get started, enable IAM Roles Anywhere, connect it to your OIDC IdP, and embed an approval step in your CI pipeline so every credential request is logged and can be approved or denied automatically.\n\n- In our pilot we cut privileged-credential incidents by 70% and onboarding time by 40%, but the biggest hurdle was designing truly least-privilege policies; start narrow, watch CloudTrail, and broaden only as needed.\n\nHave you tried agentic access, or are you still managing keys manually?\n\n#aws\n#cloudsecurity\n#identityaccess\n#devops\n#softwaredevelopment",
-  "imagePrompt": "An isometric illustration of an enterprise‑managed AWS access workflow. In the foreground, a sleek rack‑mount server labeled “IAM Roles Anywhere” (gear‑shaped icon with a small “role” badge) receives a glowing, translucent token labeled “short‑lived credential” from a nearby identity‑provider appliance (metal box displaying the OIDC logo). A thin data‑flow line connects the token to a stylized EC2 instance icon. In the background, a rusted, oversized key labeled “static access key” sits in a trash bin, symbolizing discarded credential sprawl. Cool teal and dark‑gray tones dominate, with AWS‑orange highlights on the token and gear. Soft directional lighting casts subtle shadows, emphasizing depth and the flow from IdP to AWS role to compute resource.",
-  "draftMessageId": 148
+  "status": "idle",
+  "telegramOffset": 249590284,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
