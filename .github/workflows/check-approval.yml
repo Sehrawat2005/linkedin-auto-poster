@@ -5,6 +5,14 @@ on:
     - cron: "*/5 * * * *" # every 5 minutes — only safe to poll this often on a public repo
   workflow_dispatch: {} # lets you trigger a run manually from the Actions tab
 
+# An external cron can fire this more often than a "busy" run (one that actually
+# generates/sends a draft) takes to finish - without this, a second run can start
+# from stale state before the first one's commit lands, generate a duplicate draft,
+# and fail to push. This queues overlapping triggers instead of racing them.
+concurrency:
+  group: check-approval
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
