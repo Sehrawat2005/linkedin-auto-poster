@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590285,
-  "topic": "cryptographically verifiable carbon emissions reporting for cloud workloads",
-  "category": "cloud computing",
-  "source": "discovery",
-  "sourceTitle": "Cryptographically Verifiable Carbon Emissions Reporting for Cloud Computing",
-  "sourceUrl": "https://dl.acm.org/doi/pdf/10.1145/3744255.3811720",
-  "sourceObjectId": "50699587",
-  "postText": "Your cloud could prove it’s green-cryptographically.\n\n- A few startups are using zero-knowledge proofs to turn raw power-usage data into tamper-evident emission certificates. The math guarantees the numbers weren’t altered after they’re signed.\n\n- AWS recently added a Carbon Footprint API that returns kilowatt-hours per service. Feed that into a zk-SNARK circuit and you get a proof anyone can verify without exposing your workload details.\n\n- For SaaS firms, attaching a verifiable badge to a billing invoice lets customers audit sustainability claims without asking for raw logs, reducing compliance overhead.\n\n- The trade-off is compute cost: generating a proof for a month’s worth of data can run 5-10× longer than a normal report. Batch processing overnight or using Spot instances keeps the extra spend under 2 % of the underlying cloud bill.\n\nDo you see verifiable carbon reporting becoming a procurement requirement?\n\n#cloudcomputing\n#aws\n#sustainability\n#devops\n#cryptography\n#greenit",
-  "imagePrompt": "Central message: Cryptographically verifiable carbon‑emission reporting lets cloud users prove sustainability without exposing raw usage data, using zero‑knowledge proofs on AWS‑provided power‑consumption metrics.  \nSpecific technology: Zero‑knowledge proof (zk‑SNARK) generation applied to AWS Carbon Footprint API data to create tamper‑evident emission certificates attached to SaaS billing.  \n\nVisual concept: An isometric, premium‑3D illustration of a modern AWS server rack feeding real‑time power‑meter readouts into a sleek, transparent data pipeline that leads to a polished, sealed “Emission Certificate” envelope stamped with a padlock and a glowing check‑mark. Beside the rack, a stylized zk‑SNARK circuit diagram (visible as interlocking gears and hash symbols) wraps around the envelope, indicating cryptographic validation. Soft green and cool blue lighting highlights the certificate, while subtle gray tones convey the data center environment.",
-  "draftMessageId": 156
+  "status": "idle",
+  "telegramOffset": 249590286,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
