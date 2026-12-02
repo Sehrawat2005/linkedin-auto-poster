@@ -34,7 +34,8 @@
     "50666375",
     "50671606",
     "50663039",
-    "50699587"
+    "50699587",
+    "50697450"
   ],
   "usedTopics": [
     "Privacy-focused AI model outperforms big players in PII detection",
@@ -72,6 +73,7 @@
     "Lessons from the US Air Force cloud breach on IAM and zero‑trust",
     "Deep dive into Trainium3 inference microarchitecture and practical impact",
     "Enterprise‑managed agentic access for AWS reduces credential sprawl",
-    "cryptographically verifiable carbon emissions reporting for cloud workloads"
+    "cryptographically verifiable carbon emissions reporting for cloud workloads",
+    "Analyzing AWS Quick Docs, Sheets, and Slides for developer automation"
   ]
 }

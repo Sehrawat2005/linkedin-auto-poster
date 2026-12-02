@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590286,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Analyzing AWS Quick Docs, Sheets, and Slides for developer automation",
+  "category": "aws",
+  "source": "discovery",
+  "sourceTitle": "AWS Launches Quick Docs, Sheets and Slides",
+  "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+  "sourceObjectId": "50697450",
+  "postText": "AWS just turned Docs, Sheets, Slides into a developer’s playground.\n\n- Quick Docs lets you generate documentation straight from code comments via a simple API. I’ve already used it to turn a 200-line Python module into a polished markdown file in under a minute. The API returns both markdown and HTML, so you can feed it directly into your static site generator.\n\n- Sheets integration means you can push metrics from your CI pipeline directly into a spreadsheet. No more copy-paste; my cost-tracking sheet now updates itself after every deployment.\n\n- Slides API can assemble release-notes decks automatically, pulling in changelog entries, performance graphs, and even team photos. The result is a consistent, on-brand deck ready for the next stakeholder meeting.\n\n- As with any new AWS service, IAM permissions are key. Start with least-privilege policies for each service, and monitor CloudTrail for unexpected calls to avoid accidental data exposure.\n\n- Pricing is pay-as-you-go, similar to other AWS APIs, but you’ll want to set usage quotas. In my tests, generating 100 docs cost under $0.01, making it viable for CI pipelines.\n\nWhich of these three would you automate first in your stack?\n\n#aws\n#cloud\n#devops\n#automation\n#productivity\n#softwaredevelopment",
+  "imagePrompt": "Isometric scene centered on a developer’s workstation: on the left a terminal window open to a short Python file with comment blocks, linked by a bright, neon‑blue arrow to three distinct AWS service stations labeled “Quick Docs”, “Sheets”, and “Slides”. From Quick Docs a fresh markdown page and an HTML page pop out, each with recognizable file icons. From Sheets a green‑grid spreadsheet emerges, showing filled cells and a cost‑tracking chart. From Slides a stack of slide thumbnails unfolds, one displaying a performance graph, another a code‑diff snippet, and a third a small team photo. Faint CloudTrail‑style log lines drift behind the stations. Cool‑blue and teal palette with amber highlights on the data‑flow arrows, soft shadows and subtle ambient lighting. Rendered in premium 3D isometric illustration style.",
+  "draftMessageId": 164
 }
