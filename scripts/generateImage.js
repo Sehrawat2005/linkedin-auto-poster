@@ -90,6 +90,10 @@ ${postText}
     body: JSON.stringify({
       model: GROQ_MODEL,
       messages: [{ role: "user", content: prompt }],
+      // See discoverTopic.js - keeps gpt-oss's hidden reasoning from eating the
+      // token budget the actual scene description needs.
+      reasoning_effort: "low",
+      max_completion_tokens: 1500,
     }),
   });
 

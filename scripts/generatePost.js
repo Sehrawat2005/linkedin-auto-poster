@@ -31,6 +31,10 @@ Voice:
     body: JSON.stringify({
       model: GROQ_MODEL,
       messages: [{ role: "user", content: prompt }],
+      // See discoverTopic.js - keeps gpt-oss's hidden reasoning from eating the
+      // token budget the actual post needs.
+      reasoning_effort: "low",
+      max_completion_tokens: 3000,
     }),
   });
 

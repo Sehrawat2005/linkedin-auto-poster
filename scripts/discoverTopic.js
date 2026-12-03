@@ -111,6 +111,13 @@ The "post" value must follow this structure:
           model: GROQ_MODEL,
           messages: [{ role: "user", content: prompt }],
           response_format: { type: "json_object" },
+          // gpt-oss models spend tokens on hidden reasoning before the visible
+          // answer - at the default "medium" effort that can eat the whole budget
+          // before the model even starts the JSON, which Groq reports as
+          // json_validate_failed ("max completion tokens reached"). Lowering
+          // effort and raising the ceiling leaves enough room for the full post.
+          reasoning_effort: "low",
+          max_completion_tokens: 3000,
         }),
       });
 
