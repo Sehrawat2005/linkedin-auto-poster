@@ -37,7 +37,8 @@
     "50699587",
     "50697450",
     "50730036",
-    "50665811"
+    "50665811",
+    "50728995"
   ],
   "usedTopics": [
     "Privacy-focused AI model outperforms big players in PII detection",
@@ -78,6 +79,7 @@
     "cryptographically verifiable carbon emissions reporting for cloud workloads",
     "Analyzing AWS Quick Docs, Sheets, and Slides for developer automation",
     "Running LLMs on-prem with AWS AI Factories",
-    "Why the Cloud One breach shows the need for continuous auth monitoring"
+    "Why the Cloud One breach shows the need for continuous auth monitoring",
+    "How AWS Greenlight’s automated reasoning can harden AI agent safety policies"
   ]
 }
