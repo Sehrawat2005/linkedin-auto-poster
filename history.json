@@ -36,7 +36,8 @@
     "50663039",
     "50699587",
     "50697450",
-    "50730036"
+    "50730036",
+    "50665811"
   ],
   "usedTopics": [
     "Privacy-focused AI model outperforms big players in PII detection",
@@ -76,6 +77,7 @@
     "Enterprise‑managed agentic access for AWS reduces credential sprawl",
     "cryptographically verifiable carbon emissions reporting for cloud workloads",
     "Analyzing AWS Quick Docs, Sheets, and Slides for developer automation",
-    "Running LLMs on-prem with AWS AI Factories"
+    "Running LLMs on-prem with AWS AI Factories",
+    "Why the Cloud One breach shows the need for continuous auth monitoring"
   ]
 }

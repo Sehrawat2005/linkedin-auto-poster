@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590288,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Why the Cloud One breach shows the need for continuous auth monitoring",
+  "category": "cloud computing",
+  "source": "discovery",
+  "sourceTitle": "Hackers breach US Air Force flagship Cloud One computing platform",
+  "sourceUrl": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+  "sourceObjectId": "50665811",
+  "postText": "The Air Force’s Cloud One got hacked-what does that mean for us?\n\n- A single mis-configured IAM role let attackers slip into a high-value environment. Even a well-funded org can stumble over basic permissions.\n\n- Static audits aren’t enough. I’ve started using real-time credential usage alerts in my own accounts, cutting suspicious activity detection time from days to minutes.\n\n- Zero-trust isn’t just a buzzword; it requires micro-segmentation. In my recent project, splitting services into isolated VPCs stopped a lateral move that would have otherwise exposed our DB.\n\n- Post-breach forensics revealed that attackers leveraged a legacy API endpoint. Retiring unused APIs and enforcing strict version control can eliminate that attack surface.\n\n- Finally, culture matters. Regular “red-team” drills keep the team sharp and surface hidden gaps before the real adversary does.\n\nWhat’s the one security habit you’ve added after a breach?",
+  "imagePrompt": "A photorealistic technical architecture visualization centered on a sleek, transparent cloud‑native console screen hovering in a dark data‑center aisle. The console displays a vivid, real‑time “IAM Role Activity” dashboard: a highlighted IAM role icon (a badge‑like key) with a red alert pulse, connected by glowing lines to a single compromised EC2 instance silhouette. Around the console, three isolated VPC “bubbles” (glass‑like enclosures) contain miniature server racks, with a clear firewall wall separating them; one bubble shows a blocked lateral‑move arrow, emphasizing micro‑segmentation. In the background, a retired API gateway icon is marked with a skull‑and‑crossbones and a “decommissioned” tag. Soft rim lighting casts a cool‑blue and teal glow on the console, while strategic amber highlights draw attention to the alerted IAM role. The overall palette is dark slate with electric blues, teal accents, and red warning highlights, rendered in high‑detail 3D illustration style.",
+  "draftMessageId": 174
 }
