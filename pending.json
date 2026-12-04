@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590289,
-  "topic": "How AWS Greenlight’s automated reasoning can harden AI agent safety policies",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
-  "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
-  "sourceObjectId": "50728995",
-  "postText": "AI agents are only as safe as the rules they follow - and those rules are only as reliable as our verification.\n\n- AWS Greenlight introduces formal, automated reasoning to check safety policies before deployment. Instead of manual reviews, it mathematically proves that constraints can’t be bypassed, catching edge-case loopholes that human eyes miss.\n\n- For developers, this means we can ship agents with confidence that critical guardrails - like data privacy limits or action caps - are provably enforced. In my last project, integrating Greenlight caught a subtle state-transition bug that would have let the bot exceed rate limits under rare traffic spikes.\n\n- The approach also speeds up compliance audits. Because the proof is generated automatically, auditors can verify compliance without digging through endless logs, turning a weeks-long review into minutes of artifact inspection.\n\n- However, the tool isn’t a silver bullet. It works best when policies are expressed in a formal language, which may require re-thinking how teams currently document constraints. Investing in that upfront discipline pays off when Greenlight validates the logic.\n\nWhat safety policies are you struggling to formalize for your AI agents?\n\n#aws #ai #agentsecurity #automatedreasoning #devops #cloud",
-  "imagePrompt": "A sleek, isometric illustration of an AWS‑style server rack titled “Greenlight Verification Engine” at the center. Inside the rack, a transparent, glowing proof‑tree diagram (nodes and edges labeled “policy”, “constraint”, “state”) extends from a formal policy script file into a robotic AI agent icon perched on a conveyor belt. The agent’s hand holds a shield bearing a padlock, symbolizing enforced safety guardrails. Around the rack, audit documents float as sealed folders with checkmarks, and a stylized traffic‑spike graph is shown being clipped by a red “limit” bar. Cool‑blue and teal lighting highlights the proof tree, while warm amber accents emphasize the shield and lock. The perspective is slightly top‑down, emphasizing depth and the flow from formal policy → automated reasoning → proven safety on the AI agent. Style: modern isometric technology illustration with crisp line work, subtle drop shadows, and a professional corporate color palette.",
-  "draftMessageId": 178
+  "status": "idle",
+  "telegramOffset": 249590290,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
