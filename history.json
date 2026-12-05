@@ -38,10 +38,10 @@
     "50697450",
     "50730036",
     "50665811",
-    "50728995"
+    "50728995",
+    "50687249"
   ],
   "usedTopics": [
-    "Privacy-focused AI model outperforms big players in PII detection",
     "Using AWS Nitro Sandboxes for container isolation across EKS, ECS, and EC2",
     "Cost‑effective, scriptable GeoDNS migration from Route53 to Bunny",
     "Securing third‑party AWS integrations after recent backdoor attacks",
@@ -80,6 +80,7 @@
     "Analyzing AWS Quick Docs, Sheets, and Slides for developer automation",
     "Running LLMs on-prem with AWS AI Factories",
     "Why the Cloud One breach shows the need for continuous auth monitoring",
-    "How AWS Greenlight’s automated reasoning can harden AI agent safety policies"
+    "How AWS Greenlight’s automated reasoning can harden AI agent safety policies",
+    "Why software engineering is morphing into a product discipline"
   ]
 }

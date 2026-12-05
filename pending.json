@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590290,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Why software engineering is morphing into a product discipline",
+  "category": "software engineering",
+  "source": "discovery",
+  "sourceTitle": "Software Engineering Metamorphosis",
+  "sourceUrl": "https://twitter.com/katelyn_lesse/status/2114542280535318557",
+  "sourceObjectId": "50687249",
+  "postText": "Is software engineering becoming product design?\n\n- I’ve noticed teams treating code like a feature, not a deliverable. The line between writing code and shaping user experience is blurring, and engineers are asked to validate assumptions with real users.\n\n- Metrics have shifted. Instead of velocity, we track activation rates, churn, and NPS for a single module. Engineers now own the loop from prototype to production, iterating based on live data.\n\n- Tooling follows suit. Low-code UI builders, feature flag services, and A/B testing platforms sit alongside CI/CD pipelines, letting developers ship experiments as fast as a PR.\n\n- Career paths are changing. The classic senior-engineer ladder now includes product-owner tracks, and performance reviews reward impact on business outcomes more than lines of code.\n\n- Companies that embraced this metamorphosis report 20-30% faster time-to-value and higher team morale, because developers see the direct results of their work.\n\nWhat’s your take-are we ready to own product outcomes as engineers?\n\n#softwareengineering\n#productdevelopment\n#devops\n#engineeringculture\n#techlead\n#softwaredesign",
+  "imagePrompt": "A sleek isometric illustration centered on a modern developer workstation: a high‑resolution monitor split down the middle—left side shows a classic IDE with lines of code, right side displays a polished UI mock‑up of the same feature with live A/B‑test toggle switches and tiny overlay graphs (activation, churn, NPS). Around the desk sit a physical feature‑flag toggle board and a small whiteboard with sprint metrics. Soft, cool‑blue and teal lighting casts subtle shadows, emphasizing the seamless flow from code to product outcome. The style is a premium 3D‑isometric tech illustration with crisp details and a professional palette.",
+  "draftMessageId": 183
 }
