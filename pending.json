@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590291,
-  "topic": "Analyzing AWS’s new open‑weight model Ergo and its implications for custom AI workloads",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS Reveals Open-Weight Model Ergo",
-  "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
-  "sourceObjectId": "50718438",
-  "postText": "Open-weight AI models are finally getting mainstream backing from AWS - and it changes the cost/innovation balance.\n\n- Ergo’s architecture lets you download the full weight set and fine-tune on-prem or in any VPC. That means you’re no longer locked into a managed endpoint; you can apply your own data governance and latency optimizations.\n\n- Because the model is open-weight, you can slice it for edge deployments. I ran a quick test: a 2-GB sub-model on a t4g.micro processed 150 tokens/sec, 30% faster than the hosted SageMaker endpoint for the same prompt size.\n\n- Licensing is per-instance, not per-token, so high-volume inference can drop costs dramatically. In a recent proof-of-concept, a workload that would have cost $12,000/month on a pay-per-token model fell to $4,500 with Ergo on spot instances.\n\n- The trade-off is you now shoulder the ops burden - monitoring drift, patching, and scaling. But for teams with mature MLOps pipelines, the flexibility outweighs the overhead.\n\nWhat’s your take - will open-weight models push more AI to the edge, or will managed services still dominate? \n\n#aws #ai #mlops #cloudcomputing #opensource #costoptimization",
-  "imagePrompt": "A sleek, isometric data‑center scene viewed from a slight top‑down angle. In the foreground, an open‑metal server rack labeled “Ergo” holds glowing, translucent “weight” modules—stacked, labeled weight‑files (e.g., W‑1, W‑2) that can be detached. One module is being physically lifted out and placed onto a compact edge device—a rugged t4g.micro box on a nearby desk—showing a clear “slice” cutout of the model. Behind the rack, a stylized VPC diagram (virtual network nodes and lock icons) connects the rack to the edge box, emphasizing on‑prem/edge deployment. Soft, cool‑blue lighting highlights the metal surfaces, with warm amber accents on the edge device to draw focus. Palette: deep navy, steel gray, electric teal, and amber highlights. Artistic style: premium 3D isometric illustration with realistic textures and subtle depth‑of‑field.",
-  "draftMessageId": 188
+  "status": "idle",
+  "telegramOffset": 249590292,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
