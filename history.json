@@ -39,10 +39,10 @@
     "50730036",
     "50665811",
     "50728995",
-    "50687249"
+    "50687249",
+    "50718438"
   ],
   "usedTopics": [
-    "Using AWS Nitro Sandboxes for container isolation across EKS, ECS, and EC2",
     "Cost‑effective, scriptable GeoDNS migration from Route53 to Bunny",
     "Securing third‑party AWS integrations after recent backdoor attacks",
     "Analyzing daily GPU rental price differences across major cloud providers and practical cost‑saving tactics",
@@ -81,6 +81,7 @@
     "Running LLMs on-prem with AWS AI Factories",
     "Why the Cloud One breach shows the need for continuous auth monitoring",
     "How AWS Greenlight’s automated reasoning can harden AI agent safety policies",
-    "Why software engineering is morphing into a product discipline"
+    "Why software engineering is morphing into a product discipline",
+    "Analyzing AWS’s new open‑weight model Ergo and its implications for custom AI workloads"
   ]
 }
