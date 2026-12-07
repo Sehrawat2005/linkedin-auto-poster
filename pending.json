@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590292,
-  "topic": "Why freelance web development is hitting a wall and how agencies can adapt",
-  "category": "web development",
-  "source": "discovery",
-  "sourceTitle": "The end of freelance web development",
-  "sourceUrl": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-  "sourceObjectId": "50732864",
-  "postText": "Freelance web devs are disappearing - is the market shifting?\n\n- Clients now demand end-to-end digital experiences, not just a static site. They expect SEO, CRO, and cloud hosting baked in, which forces freelancers to wear many hats and stretch thin.\n\n- Platforms like Wix, Squarespace, and AI-assistants let non-technical founders launch sites in minutes. The low-code wave reduces the perceived need for a hired specialist.\n\n- Larger agencies are bundling services and offering subscription models, giving clients predictable costs and ongoing support. This predictable revenue is hard for freelancers to match.\n\n- My own agency switched to a retainer-based model and saw a 30% increase in client lifetime value within six months, because we could guarantee performance monitoring and rapid updates.\n\n- For freelancers who want to stay relevant, niching down on high-impact areas-like performance optimization on AWS or secure CI/CD pipelines-creates a moat that generic site builders can’t replicate.\n\nWhat’s your take? Are you seeing the same trend in your client base?\n\n#webdevelopment\n#freelance\n#digitalmarketing\n#aws\n#cloudcomputing\n#softwareengineering",
-  "imagePrompt": "A premium 3D illustration centered on a sleek, transparent AWS console dashboard floating above a modern server rack. The dashboard displays a live performance graph, a CI/CD pipeline flowchart with a lock icon on the final “Deploy” node, and a glowing “Retainer” badge. In the foreground, a single developer’s workstation shows a tangled mess of icons (Wix, Squarespace, generic code editors) spilling over, contrasted with a clean, organized agency workspace where the AWS dashboard sits. The perspective is slightly elevated, looking down the aisle of the rack, with soft studio lighting that highlights the glass screens and metal chassis. Color palette: AWS orange‑red, cool blues for the pipeline, muted steel grays for the rack, and subtle teal accents for the retainer badge. Style: photorealistic technical architecture visualization.",
-  "draftMessageId": 193
+  "status": "idle",
+  "telegramOffset": 249590293,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
