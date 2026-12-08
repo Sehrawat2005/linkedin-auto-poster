@@ -41,10 +41,10 @@
     "50728995",
     "50687249",
     "50718438",
-    "50732864"
+    "50732864",
+    "50737665"
   ],
   "usedTopics": [
-    "Securing third‑party AWS integrations after recent backdoor attacks",
     "Analyzing daily GPU rental price differences across major cloud providers and practical cost‑saving tactics",
     "Integrating AI agents into software engineering workflows with ASE 2.0",
     "Hidden Lambda billing for idle memory after execution",
@@ -83,6 +83,7 @@
     "How AWS Greenlight’s automated reasoning can harden AI agent safety policies",
     "Why software engineering is morphing into a product discipline",
     "Analyzing AWS’s new open‑weight model Ergo and its implications for custom AI workloads",
-    "Why freelance web development is hitting a wall and how agencies can adapt"
+    "Why freelance web development is hitting a wall and how agencies can adapt",
+    "How the new AWS re:Invent 2026 Resources Hub can speed up developer onboarding"
   ]
 }
