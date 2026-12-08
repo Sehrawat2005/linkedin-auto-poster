@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590293,
-  "topic": "How the new AWS re:Invent 2026 Resources Hub can speed up developer onboarding",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS re:Invent 2026 Resources Hub",
-  "sourceUrl": "https://resources.anthropic.com/2026-aws-reinvent-resources-hub",
-  "sourceObjectId": "50737665",
-  "postText": "New AWS re:Invent hub drops a treasure trove you can’t ignore.\n\n- I dug into the hub this week and found curated starter labs for every major service. Instead of hunting docs, you can spin up a fully-configured environment in under 10 minutes - a real boost for junior devs.\n\n- The “quick-start” videos are broken into bite-size modules with code-ready snippets. I tried the serverless analytics track and cut my prototype time from a day to two hours, thanks to pre-wired IAM roles.\n\n- Community-driven cheat sheets live alongside official guides. One sheet on cost-allocation tags helped me spot a 15% waste in my dev account within the first week.\n\n- The hub also bundles a feedback loop: you can submit a “missing scenario” and see a response in days. It feels like AWS is finally listening to the on-ground pain points.\n\n- For agencies, the bundled marketing assets (logo packs, demo decks) let us showcase AWS solutions to clients without spending weeks on slide design.\n\nWhat part of the new hub have you tried, and how did it change your workflow?\n\n#aws #cloud #devops #softwaredevelopment #webdevelopment #digitalmarketing",
-  "imagePrompt": "Central message: The new AWS re:Invent Resources Hub dramatically accelerates developer onboarding by providing ready‑made labs, quick‑start videos, cheat sheets, and pre‑configured environments.\n\nSpecific technology: AWS re:Invent 2026 Resources Hub – a curated portal that spins up fully configured AWS environments (including serverless services, IAM roles, cost‑allocation tags) in minutes for rapid onboarding.\n\nVisual concept (premium 3D illustration):\nA sleek, modern AWS console dashboard displayed on a large, glass‑like monitor sits on a minimalist desk. On the screen, a vivid 3‑D diagram shows a “click‑to‑launch” button releasing a cascade of glowing AWS service icons (Lambda, S3, DynamoDB, IAM role badge, Cost Explorer tag) that instantly assemble into a compact, transparent cloud‑environment sphere labeled “10‑min Lab”. Around the monitor, open notebooks, a coffee mug, and a timer icon (10 min) emphasize speed. The perspective is slightly angled from above, with soft, cool‑blue and white lighting casting subtle reflections on the desk. Color palette: AWS orange accents, cool blues, white highlights. Style: premium photorealistic 3D illustration with cinematic lighting.",
-  "draftMessageId": 198
+  "status": "idle",
+  "telegramOffset": 249590294,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
