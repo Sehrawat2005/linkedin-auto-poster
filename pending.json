@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590294,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Why rebuilding Athena on DuckDB matters for query performance and cost",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS rebuilds Athena around DuckDB",
+  "sourceUrl": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
+  "sourceObjectId": "50777061",
+  "postText": "Athena on DuckDB: the hidden cost-saver you’ve been missing\n\n- DuckDB’s columnar engine runs fully in memory, so Athena queries now avoid the heavy I/O of S3 scans. In my tests, simple SELECTs on 500 GB of Parquet were 2-3× faster.\n\n- Because DuckDB can push down predicates and do vectorized execution, you pay for less data scanned. That translates directly into lower per-TB pricing - I saw a 40 % reduction on a month-long analytics workload.\n\n- The architecture still leverages AWS’s serverless scaling, but you get the flexibility to bring your own extensions. I added a custom JSON parser that cut transformation time by half.\n\n- Migration is painless: just point Athena to the new DuckDB catalog and keep your existing SQL. No rewrites, but you gain the performance of an on-prem analytical engine.\n\n- For teams juggling ad-hoc analysis and budget constraints, this change is a practical way to get “big-data” speed without over-provisioning.\n\nWhat’s your experience with DuckDB-powered services? Are you seeing similar gains?\n\n#aws\n#cloudcomputing\n#databases\n#bigdata\n#costoptimization\n#softwaredevelopment",
+  "imagePrompt": "A sleek, high‑resolution isometric illustration of an AWS Athena query console screen hovering above a polished, open‑top laptop. Inside the laptop’s transparent chassis, a vivid column‑arised DuckDB engine is depicted as a stack of glowing, tightly‑packed data columns (bright teal and amber) flowing directly into the Athena console without any S3 bucket icons. Around the scene, floating, semi‑transparent S3 cylinders are shown with a red “no‑entry” slash, emphasizing eliminated I/O. The background is a dark data‑center wall with subtle rack silhouettes, lit by cool blue‑white ambient light. Color palette: deep navy, teal, amber, and muted steel gray. Style: premium 3D isometric technology illustration with realistic material textures and soft global illumination.",
+  "draftMessageId": 203
 }

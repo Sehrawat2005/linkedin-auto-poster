@@ -42,10 +42,10 @@
     "50687249",
     "50718438",
     "50732864",
-    "50737665"
+    "50737665",
+    "50777061"
   ],
   "usedTopics": [
-    "Analyzing daily GPU rental price differences across major cloud providers and practical cost‑saving tactics",
     "Integrating AI agents into software engineering workflows with ASE 2.0",
     "Hidden Lambda billing for idle memory after execution",
     "AI‑generated AWS emulator reshapes developer workflow",
@@ -84,6 +84,7 @@
     "Why software engineering is morphing into a product discipline",
     "Analyzing AWS’s new open‑weight model Ergo and its implications for custom AI workloads",
     "Why freelance web development is hitting a wall and how agencies can adapt",
-    "How the new AWS re:Invent 2026 Resources Hub can speed up developer onboarding"
+    "How the new AWS re:Invent 2026 Resources Hub can speed up developer onboarding",
+    "Why rebuilding Athena on DuckDB matters for query performance and cost"
   ]
 }
