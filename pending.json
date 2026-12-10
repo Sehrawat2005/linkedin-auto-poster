@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590295,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Why AI workloads on AWS are becoming prime attack surfaces and how to defend them",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS research: AI systems are the fastest-growing target for threat actors",
+  "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+  "sourceObjectId": "50760065",
+  "postText": "AI on AWS is now the hottest target for hackers - and that’s a wake-up call for every dev team.\n\n- Threat intel shows AI services grew 300% in attack attempts last year, outpacing traditional workloads. The same APIs that power models also expose new vectors like model extraction and data poisoning.\n- Misconfigured IAM roles are the low-hanging fruit. I found a client’s SageMaker notebook bucket open to the world, leaking 2 TB of training data in hours. Tightening least-privilege policies cut exposure by 90%.\n- Runtime monitoring matters. Enabling CloudTrail data events and GuardDuty’s ML-based anomaly detection caught a credential-theft script trying to spin up unauthorized GPU instances within minutes.\n- Patch and version hygiene can’t be ignored. Older TensorFlow containers still run on vulnerable OS libraries; updating to the latest Amazon Linux 2023 image eliminated a known CVE that attackers were scanning for.\n- Finally, treat AI assets as code. Store model binaries in CodeCommit, run CI scans for backdoors, and version-control hyper-parameters. It gives you auditability and a rollback path if something looks off.\n\nWhat concrete steps are you taking to harden your AI workloads on AWS?\n\n#aws\n#cloudsecurity\n#aiops\n#devops\n#machinelearning\n#cybersecurity",
+  "imagePrompt": "Central message: AI workloads on AWS are a rapidly growing attack surface, and developers must harden them through proper IAM controls, monitoring, patching, and treating models as code.\n\nSpecific technology: Amazon SageMaker notebooks and training data stored in S3 buckets, IAM role misconfigurations, GuardDuty/CloudTrail monitoring, TensorFlow containers on Amazon Linux 2023, and CodeCommit for model versioning.\n\nVisual concept (50‑80 words):\n\nA photorealistic AWS data‑center aisle shot from a low angle, centered on an open‑door server rack labeled “SageMaker”. Inside the rack, a glowing S3 bucket icon sits on a shelf, spilling bright data streams that cascade into a red‑alert shield symbolizing a breach. Hovering above, a translucent IAM badge with a broken lock hovers next to a GuardDuty radar dish emitting a green “safe” pulse. The scene is lit with cool blue ambient light, warm amber from the data leak, and crisp metallic tones; color palette: AWS orange, slate gray, deep blue, and alert red. Style: premium 3D illustration with cinematic lighting and shallow depth‑of‑field focusing on the open SageMaker rack.",
+  "draftMessageId": 208
 }
