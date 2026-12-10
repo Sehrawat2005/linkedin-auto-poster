@@ -12,32 +12,50 @@ function loadHistory() {
   return JSON.parse(fs.readFileSync(HISTORY_PATH, "utf8"));
 }
 
-function recordHistory({ topic, sourceObjectId }) {
+// Hashtags always sit on their own line at the end of the post - pull them from
+// there rather than scanning the whole text, so a stray "#1" in a body point
+// about e.g. pricing tiers doesn't get mistaken for a hashtag.
+function extractHashtags(postText) {
+  const lastLine = postText.trim().split("\n").pop() || "";
+  return (lastLine.match(/#[a-z0-9_]+/gi) || []).map((h) => h.toLowerCase());
+}
+
+function recordHistory({ topic, sourceObjectId, postText }) {
   const history = loadHistory();
   if (sourceObjectId) {
     history.usedObjectIds = [...(history.usedObjectIds || []), sourceObjectId].slice(-100);
   }
   history.usedTopics = [...(history.usedTopics || []), topic].slice(-40);
+  const newHashtags = postText ? extractHashtags(postText) : [];
+  if (newHashtags.length) {
+    history.usedHashtags = [...(history.usedHashtags || []), ...newHashtags].slice(-60);
+  }
   fs.writeFileSync(HISTORY_PATH, JSON.stringify(history, null, 2) + "\n");
 }
 
 async function generateDiscoveryDraft({ groqKey, pollinationsKey, botToken, chatId, pending }) {
   const history = loadHistory();
   const candidates = await discoverCandidates(history.usedObjectIds || []);
-  const result = await generateDiscoveredPost({ candidates, usedTopics: history.usedTopics || [], groqKey });
+  const result = await generateDiscoveredPost({
+    candidates,
+    usedTopics: history.usedTopics || [],
+    usedHashtags: history.usedHashtags || [],
+    groqKey,
+  });
 
   console.log(
     `Discovered topic: "${result.topic}"${result.sourceTitle ? ` (from: ${result.sourceTitle})` : " (self-proposed)"}`
   );
 
   await sendDraftForReview({ ...result, source: "discovery", botToken, chatId, pending, groqKey, pollinationsKey });
-  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId });
+  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, postText: result.postText });
 }
 
 async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, chatId, pending }) {
   console.log(`Generating post for custom topic: "${topic}"`);
+  const history = loadHistory();
   const headlines = await getTrendingContext(topic);
-  const postText = await generatePost(topic, groqKey, headlines);
+  const postText = await generatePost(topic, groqKey, headlines, history.usedHashtags || []);
 
   await sendDraftForReview({
     topic,
@@ -54,7 +72,7 @@ async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, 
     pollinationsKey,
   });
 
-  recordHistory({ topic, sourceObjectId: null });
+  recordHistory({ topic, sourceObjectId: null, postText });
 }
 
 async function main() {

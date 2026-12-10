@@ -1,4 +1,5 @@
 const { searchStories } = require("./hackerNews");
+const { formatPoolForPrompt } = require("./hashtagPool");
 
 const GROQ_MODEL = "openai/gpt-oss-120b";
 
@@ -53,7 +54,7 @@ function extractJson(text) {
   }
 }
 
-async function generateDiscoveredPost({ candidates, usedTopics = [], groqKey }) {
+async function generateDiscoveredPost({ candidates, usedTopics = [], usedHashtags = [], groqKey }) {
   const hasCandidates = candidates.length > 0;
   const candidateList = candidates
     .slice(0, 12)
@@ -67,13 +68,23 @@ async function generateDiscoveredPost({ candidates, usedTopics = [], groqKey }) 
         .join("\n")}`
     : "";
 
+  const hashtagAvoidBlock = usedHashtags.length
+    ? `\n\nYou've used these hashtags recently - don't just default to the same 5-6 again. Pick a genuinely different mix this time (a couple of repeats are fine if they're truly the best fit, but vary it):\n${[
+        ...new Set(usedHashtags),
+      ]
+        .slice(-25)
+        .join(" ")}`
+    : "";
+
+  const hashtagPoolBlock = `\n\nHashtag pool, by category (broad = high-traffic, niche = more specific/less competition):\n${formatPoolForPrompt()}`;
+
   const pickInstruction = hasCandidates
     ? `Here are real, recent headlines relevant to this niche:\n${candidateList}\n\nPick exactly ONE that would make the most interesting, specific LinkedIn post for a technical/marketing audience - something people would actually want to discuss, not generic. Use it as the real-world basis for your post: give your own take, analysis, or practical takeaway. Don't just restate the headline.`
     : `No fresh relevant headlines were found right now. Instead, come up with ONE specific, non-generic topic in this niche yourself - a practical tip, a common mistake, or a short checklist item. Avoid generic motivational topics.`;
 
   const prompt = `You write LinkedIn posts for someone whose niche is: software development, website development, AWS, cloud computing, and digital marketing services.
 
-${pickInstruction}${avoidBlock}
+${pickInstruction}${avoidBlock}${hashtagPoolBlock}${hashtagAvoidBlock}
 
 Respond with ONLY a JSON object (no markdown fences, no extra commentary) with exactly these keys:
 {
@@ -84,15 +95,15 @@ Respond with ONLY a JSON object (no markdown fences, no extra commentary) with e
 }
 
 The "post" value must follow this structure:
-- Line 1: a short, punchy hook (under 12 words) that makes someone stop scrolling - a bold claim, a surprising detail, or a direct question. No generic openers like "In today's world".
+- Line 1: a short, punchy hook (under 12 words) that makes someone stop scrolling - a bold claim, a surprising detail, or a direct question. No generic openers like "In today's world". Wrap the whole hook in double asterisks, e.g. **Your hook here** - this is a special marker our system converts to real bold text, it is not markdown.
 - Blank line after the hook.
-- Body: 3-5 points, each its own short paragraph (1-2 sentences, short lines), each starting with a plain hyphen "-" (ASCII character, not an arrow or bullet symbol).
+- Body: 3-5 points, each its own short paragraph (1-2 sentences, short lines), each starting with a plain hyphen "-" (ASCII character, not an arrow or bullet symbol). Wrap 3-5 of the single most important words or short phrases across the body (a number, a product/tool name, the key insight) in double asterisks the same way, e.g. **this one thing**. Be selective - never wrap a whole sentence, only the words that matter most.
 - Blank line between every paragraph - lots of white space, nothing longer than 2 sentences in a row.
 - Closing line: one short line with a clear takeaway or a genuine question to invite comments.
-- Blank line, then 5-6 relevant lowercase hashtags on their own line.
+- Blank line, then 5-6 lowercase hashtags on their own line. Draw them primarily from the hashtag pool above, for whichever category your post falls under (blend two categories' pools if the topic genuinely spans both) - pick 2-3 from "broad" and 2-3 from "niche". You may swap in at most one highly specific hashtag outside the pool if it's a perfect fit for this exact topic. Vary your picks across posts instead of defaulting to the same set every time.
 - Sound like a real person who knows this space, not a corporate press release. First person where natural, conversational, no buzzwords like "synergy", "leverage", "unlock", "game-changer".
 - 180-280 words total, excluding hashtags. Use the extra room for a real example, a concrete number, or a bit more depth on each point - don't just pad with filler.
-- Plain text only - no markdown asterisks or headers, since LinkedIn displays them as literal characters, not formatting.`;
+- Plain text only otherwise - no other markdown, no headers. Never use double asterisks anywhere except the bold hook/keywords described above (not around hashtags, not elsewhere).`;
 
   // The model occasionally fails to produce valid JSON on a given attempt
   // (Groq rejects it with json_validate_failed) - this is a one-off generation

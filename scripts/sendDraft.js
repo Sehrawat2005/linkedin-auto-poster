@@ -2,6 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const { getImageUrl, generateScenePrompt } = require("./generateImage");
 const { sendMessage, sendPhoto } = require("./telegram");
+const { applyBoldMarkers } = require("./boldText");
 
 const PENDING_PATH = path.join(__dirname, "..", "pending.json");
 
@@ -19,11 +20,16 @@ function sleep(ms) {
 // stray "n") on some Telegram clients/fonts. Normalize all of this away here, the
 // single choke point every draft passes through before being sent or published.
 function sanitizePostText(text) {
-  return text
+  const cleaned = text
     .replace(/\\r\\n|\\n/g, "\n")
     .replace(/\\t/g, " ")
     .replace(/→/g, "-") // → arrow -> plain hyphen
     .replace(/[‑–—]/g, "-"); // non-breaking hyphen / en/em dash -> plain hyphen
+
+  // Converts the model's **headline/keyword** markers into real bold Unicode
+  // text (see boldText.js) - must run after the cleanup above, before anything
+  // downstream (Telegram preview, LinkedIn publish, history) sees the text.
+  return applyBoldMarkers(cleaned);
 }
 
 // Pollinations occasionally rate-limits (503/400 "failed to get HTTP URL
