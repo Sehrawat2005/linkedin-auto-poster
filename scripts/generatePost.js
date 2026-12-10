@@ -1,9 +1,13 @@
+const { formatPoolForPrompt } = require("./hashtagPool");
+
 const GROQ_MODEL = "openai/gpt-oss-120b";
 
 async function generatePost(topic, apiKey, headlines = [], usedHashtags = []) {
   const contextBlock = headlines.length
     ? `\n\nFor grounding, here are a few recent real headlines from this space (use them for inspiration or context if relevant, don't just restate them, and don't invent facts beyond what's reasonable):\n${headlines.map((h) => `- ${h}`).join("\n")}`
     : "";
+
+  const hashtagPoolBlock = `\n\nHashtag pool, by category (broad = high-traffic, niche = more specific/less competition):\n${formatPoolForPrompt()}`;
 
   const hashtagAvoidBlock = usedHashtags.length
     ? `\n\nYou've used these hashtags recently - don't just default to the same 5-6 again. Pick a genuinely different mix this time (a couple of repeats are fine if they're truly the best fit, but vary it):\n${[
@@ -13,7 +17,7 @@ async function generatePost(topic, apiKey, headlines = [], usedHashtags = []) {
         .join(" ")}`
     : "";
 
-  const prompt = `Write a LinkedIn post about this topic: "${topic}"${contextBlock}${hashtagAvoidBlock}
+  const prompt = `Write a LinkedIn post about this topic: "${topic}"${contextBlock}${hashtagPoolBlock}${hashtagAvoidBlock}
 
 Structure it like a high-performing LinkedIn post, not a plain paragraph dump:
 - Line 1: a short, punchy hook (under 12 words) that makes someone stop scrolling - a bold claim, a surprising detail, or a direct question. No generic openers like "In today's world" or "Let's talk about". Wrap the whole hook in double asterisks, e.g. **Your hook here** - this is a special marker our system converts to real bold text, it is not markdown.
@@ -21,7 +25,7 @@ Structure it like a high-performing LinkedIn post, not a plain paragraph dump:
 - Body: 3-5 points, each its own short paragraph (1-2 sentences, short lines). Start each one with a plain hyphen "-" (ASCII character, not an arrow or bullet symbol) so it scans as a list, not a wall of text. Wrap 3-5 of the single most important words or short phrases across the body (a number, a product/tool name, the key insight) in double asterisks the same way, e.g. **this one thing**. Be selective - never wrap a whole sentence, only the words that matter most.
 - Blank line between every paragraph - lots of white space, nothing longer than 2 sentences in a row.
 - Closing line: one short line that gives a clear takeaway or asks a genuine question to invite comments.
-- Blank line, then 5-6 lowercase hashtags on their own line - mix 2-3 broad/high-traffic tags with 2-3 more specific/niche ones for this exact topic, and vary your picks across posts instead of defaulting to the same set every time.
+- Blank line, then 5-6 lowercase hashtags on their own line. Draw them primarily from the hashtag pool above, for whichever category this topic falls under (blend two categories' pools if it genuinely spans both) - pick 2-3 from "broad" and 2-3 from "niche". You may swap in at most one highly specific hashtag outside the pool if it's a perfect fit for this exact topic. Vary your picks across posts instead of defaulting to the same set every time.
 
 Voice:
 - Sound like a real person who knows this space, not a corporate press release or a motivational poster.
