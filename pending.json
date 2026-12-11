@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590297,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Cost‑saving tips when migrating homelab CI runners to AWS",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Saving money moving homelab CI runners to AWS",
+  "sourceUrl": "https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/",
+  "sourceObjectId": "50757264",
+  "postText": "𝐖𝐡𝐲 𝐲𝐨𝐮𝐫 𝐃𝐈𝐘 𝐂𝐈 𝐟𝐚𝐫𝐦 𝐢𝐬 𝐬𝐢𝐥𝐞𝐧𝐭𝐥𝐲 𝐝𝐫𝐚𝐢𝐧𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐛𝐮𝐝𝐠𝐞𝐭\n\n- Running Jenkins or GitHub Actions on a spare laptop sounds cheap, but electricity, hardware wear-and-tear, and idle time add up. In our recent move we saw a 𝟑𝟎% 𝐫𝐞𝐝𝐮𝐜𝐭𝐢𝐨𝐧 in monthly spend just by switching to spot instances.\n\n- The real magic is using 𝐀𝐖𝐒 𝐁𝐚𝐭𝐜𝐡 with auto-scaling. It spins up the exact number of runners you need for each pipeline, then terminates them instantly, eliminating idle costs.\n\n- Pair that with 𝐄𝐂𝟐 𝐒𝐚𝐯𝐢𝐧𝐠𝐬 𝐏𝐥𝐚𝐧𝐬 for predictable workloads. Even a modest 1-year plan shaved another 𝟏𝟓% off the compute bill without locking us into a single instance type.\n\n- Don't forget storage: moving artifacts to 𝐒𝟑 𝐈𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭-𝐓𝐢𝐞𝐫𝐢𝐧𝐠 kept access speeds high while cutting storage costs by half compared to on-prem NAS.\n\n- Finally, instrument your pipelines with CloudWatch metrics. Seeing a spike in 𝐪𝐮𝐞𝐮𝐞 𝐭𝐢𝐦𝐞 helped us fine-tune the scaling policy, turning a potential bottleneck into a cost-effective throughput boost.\n\nWhat’s the biggest surprise you’ve found when moving CI workloads to the cloud?\n\n#aws\n#cloudcomputing\n#cloudarchitecture\n#awslambda\n#infrastructureascode\n#devlife",
+  "imagePrompt": "A premium 3D illustration centered on an AWS Batch job diagram that visually “spins up” spot EC2 instances as CI runners. In the foreground, a sleek, semi‑transparent AWS Batch icon (a stylized hexagon with the word “Batch”) sits on a polished metal platform. From it, three realistic EC2 spot‑instance servers—each rendered as a detailed rack‑mount chassis with the AWS “spot” badge glowing green—rise like floating blocks, connected by thin data‑flow arrows that pulse outward. Beside the batch node, an EC2 Savings Plan card (a glossy, rectangular card with the AWS “Savings Plan” logo) is positioned like a discount coupon, partially overlaying a smaller EC2 instance that is solidly seated, indicating a reserved‑type workload. In the background, a translucent S3 bucket rendered as a physical metal container with the “Intelligent‑Tiering” label sits on a lower shelf, with arrows showing data moving from the spot instances into the bucket, while a subtle lightning‑bolt icon indicates cost‑saving. The scene rests on a dark‑gray tech‑themed tabletop with soft ambient rim lighting, highlighting the glowing green spot badges and the warm amber of the Savings Plan card. Color palette: AWS brand blues and whites, green accents for spot pricing, amber/gold for Savings Plan, and metallic grays for hardware. Style: photorealistic 3D product visualization with crisp depth‑of‑field, focusing sharply on the Batch node and rising instances, while the background elements remain slightly blurred to emphasize the cost‑optimization workflow.",
+  "draftMessageId": 214
 }
