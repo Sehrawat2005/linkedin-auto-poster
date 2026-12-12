@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590298,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Why exposed AI workloads are the hottest attack surface in AWS today",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
+  "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+  "sourceObjectId": "50776736",
+  "postText": "𝐄𝐱𝐩𝐨𝐬𝐞𝐝 𝐀𝐈 𝐰𝐨𝐫𝐤𝐥𝐨𝐚𝐝𝐬 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐡𝐚𝐜𝐤𝐞𝐫 𝐠𝐨𝐥𝐝𝐦𝐢𝐧𝐞\n\n- Recent 𝐌𝐚𝐝𝐏𝐨𝐭 research shows that unsecured AI APIs attract 3-times more probes than traditional services. Attackers scan for open endpoints that expose model weights or inference logs.\n- Most breaches stem from 𝐦𝐢𝐬𝐜𝐨𝐧𝐟𝐢𝐠𝐮𝐫𝐞𝐝 𝐈𝐀𝐌 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 that grant public read access to S3 buckets storing training data. A single public bucket can leak terabytes of proprietary data.\n- Even when you lock the API, 𝐦𝐨𝐝𝐞𝐥 𝐞𝐱𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧 𝐚𝐭𝐭𝐚𝐜𝐤𝐬 can reconstruct your model by querying it at scale. Limiting request rates and adding response noise are essential defenses.\n- Companies often overlook 𝐦𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠; without CloudTrail alerts on unusual inference patterns, you miss the early warning signs. Deploy GuardDuty custom findings to flag spikes.\n- A practical step: move sensitive models behind 𝐀𝐖𝐒 𝐏𝐫𝐢𝐯𝐚𝐭𝐞𝐋𝐢𝐧𝐤 and enforce 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞-𝐛𝐚𝐬𝐞𝐝 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 that only allow your VPC. Pair this with encrypted model artifacts using KMS.\n\nWhat safeguards have you added to protect your AI workloads?\n\n#aws\n#cloudcomputing\n#awslambda\n#cloudsecurity\n#ai\n#infrastructureascode",
+  "imagePrompt": "Central message: Exposed AI APIs, public S3 buckets, and lack of monitoring make AI workloads the most attractive attack surface in AWS; proper isolation (PrivateLink, VPC‑only policies, KMS encryption) is essential.\n\nTechnology focus: AWS AI services (model endpoints, S3 storage of model artifacts) and security controls (IAM policies, PrivateLink, CloudTrail/GuardDuty monitoring).\n\nVisual concept (50‑80 words):\nA photorealistic AWS data‑center aisle at dusk, foregrounding a sleek steel rack labeled “S3 Buckets” with one open door exposing glowing JSON files (model weights) spilling onto a metallic floor. Adjacent rack titled “AI Endpoint” shows a transparent service pod with a bright API endpoint antenna; red‑orange alert icons hover above it. Behind them, a sealed “PrivateLink” conduit—metal pipe with a lock—connects the two racks, while a subtle blue “CloudTrail” log stream runs along the ceiling, illuminated by soft backlighting. Color palette: dark slate, amber alerts, cool cyan logs, and muted steel. Style: photorealistic conceptual scene with cinematic lighting and shallow depth of field.",
+  "draftMessageId": 219
 }

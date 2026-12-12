@@ -45,10 +45,10 @@
     "50737665",
     "50777061",
     "50760065",
-    "50757264"
+    "50757264",
+    "50776736"
   ],
   "usedTopics": [
-    "AI‑generated AWS emulator reshapes developer workflow",
     "Serverless ClickHouse on AWS Fargate for cost‑effective analytics",
     "Open‑source LLM inference on AWS Trainium with TrnRT",
     "Serverless peer‑to‑peer multiplayer using Trystero",
@@ -87,9 +87,11 @@
     "How the new AWS re:Invent 2026 Resources Hub can speed up developer onboarding",
     "Why rebuilding Athena on DuckDB matters for query performance and cost",
     "Why AI workloads on AWS are becoming prime attack surfaces and how to defend them",
-    "Cost‑saving tips when migrating homelab CI runners to AWS"
+    "Cost‑saving tips when migrating homelab CI runners to AWS",
+    "Why exposed AI workloads are the hottest attack surface in AWS today"
   ],
   "usedHashtags": [
-    "#devlife"
+    "#devlife",
+    "#infrastructureascode"
   ]
 }
