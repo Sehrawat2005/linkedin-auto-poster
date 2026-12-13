@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590299,
-  "topic": "AI-powered email replies in AWS SES and what it means for marketers and devs",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS SES introduces Autonomous Replies to enable AI-powered email conversations",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-  "sourceObjectId": "50850668",
-  "postText": "𝐘𝐨𝐮𝐫 𝐢𝐧𝐛𝐨𝐱 𝐣𝐮𝐬𝐭 𝐠𝐨𝐭 𝐚𝐧 𝐀𝐈 𝐚𝐬𝐬𝐢𝐬𝐭𝐚𝐧𝐭-𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐚𝐧𝐲 𝐜𝐨𝐝𝐞\n\n- 𝐀𝐦𝐚𝐳𝐨𝐧 𝐒𝐄𝐒 now offers Autonomous Replies, letting you auto-respond to inbound mail with LLM-generated text. The feature lives inside the service, so you don’t need to spin up separate Lambda functions or manage API keys.\n\n- For marketers, this means real-time, personalized follow-ups at scale. A campaign that used to rely on static templates can now reply with context-aware language, boosting engagement rates by up to 30% in early tests.\n\n- Developers gain a clean, cost-effective pattern: route inbound mail to an SES receipt rule, enable the new reply action, and let the built-in model handle the rest. No extra compute, no model-hosting headaches.\n\n- Security stays front-and-center. Replies are generated within the AWS trust boundary, and you can attach IAM policies to restrict which email addresses trigger AI replies, preventing abuse.\n\n- Start small-enable the feature on a single support mailbox, monitor reply quality, and iterate. The payoff is faster response times and a more human touch without hiring extra staff.\n\nWhat’s the first use-case you’d automate with AI email replies?\n\n#aws #cloudcomputing #cloudnative\n#awslambda #awscommunity #cloudarchitecture\n#digitalmarketing #contentmarketing #growthmarketing",
-  "imagePrompt": "A premium 3D illustration centered on an Amazon SES “receipt rule” console panel rendered as a sleek, glass‑like dashboard screen. On the screen, a highlighted “Autonomous Replies” toggle glows green. Flowing from the panel, a realistic envelope icon (classic white paper mail) travels through a transparent pipe that morphs into a stylized AI brain composed of layered silicon chips and tiny neural‑network nodes, then emerges as a second envelope delivering a reply. The background shows a minimalist data‑center aisle with rack‑mounted servers, subtly illuminated in cool blues and soft amber. The perspective is slightly angled, looking down at the dashboard while the pipe‑brain‑envelope sequence arcs toward the foreground, bathed in soft directional lighting that highlights the metallic surfaces and the glowing AI brain. Color palette: AWS orange accents, muted steel gray, deep navy, and teal highlights for the AI element. Style: photorealistic technical architecture visualization.",
-  "draftMessageId": 224
+  "status": "idle",
+  "telegramOffset": 249590300,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
