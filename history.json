@@ -46,10 +46,10 @@
     "50777061",
     "50760065",
     "50757264",
-    "50776736"
+    "50776736",
+    "50850668"
   ],
   "usedTopics": [
-    "Serverless ClickHouse on AWS Fargate for cost‑effective analytics",
     "Open‑source LLM inference on AWS Trainium with TrnRT",
     "Serverless peer‑to‑peer multiplayer using Trystero",
     "PowerQueue: free multi‑cloud message queue and its practical implications",
@@ -88,10 +88,14 @@
     "Why rebuilding Athena on DuckDB matters for query performance and cost",
     "Why AI workloads on AWS are becoming prime attack surfaces and how to defend them",
     "Cost‑saving tips when migrating homelab CI runners to AWS",
-    "Why exposed AI workloads are the hottest attack surface in AWS today"
+    "Why exposed AI workloads are the hottest attack surface in AWS today",
+    "AI-powered email replies in AWS SES and what it means for marketers and devs"
   ],
   "usedHashtags": [
     "#devlife",
-    "#infrastructureascode"
+    "#infrastructureascode",
+    "#digitalmarketing",
+    "#contentmarketing",
+    "#growthmarketing"
   ]
 }
