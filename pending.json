@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590300,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "How to respond fast when an AWS access key is compromised",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "My AWS key was stolen today",
+  "sourceUrl": "https://twitter.com/bryced8/status/2131247278317006974",
+  "sourceObjectId": "50855783",
+  "postText": "𝐘𝐨𝐮𝐫 𝐀𝐖𝐒 𝐤𝐞𝐲 𝐠𝐨𝐭 𝐬𝐭𝐨𝐥𝐞𝐧 - 𝐰𝐡𝐚𝐭 𝐧𝐨𝐰?\n\n- The first 5 minutes matter: immediately 𝐫𝐨𝐭𝐚𝐭𝐞 the key and disable the compromised IAM user. AWS CloudTrail can show exactly where it was used.\n\n- Run a quick 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞 𝐢𝐧𝐯𝐞𝐧𝐭𝐨𝐫𝐲: use Config or a script to list all services the key accessed. Flag any unexpected S3 buckets, EC2 instances, or Lambda functions.\n\n- Treat it as a breach: enable 𝐌𝐅𝐀 on all privileged users, enforce least-privilege policies, and consider using IAM Access Analyzer to spot overly permissive roles.\n\n- Communicate internally and with any affected customers. Transparency builds trust, and you can share the steps you took to contain the incident.\n\n- Finally, automate future protection: rotate keys regularly with AWS Secrets Manager or use short-lived 𝐬𝐞𝐬𝐬𝐢𝐨𝐧 𝐭𝐨𝐤𝐞𝐧𝐬 via STS.\n\nWhat’s your go-to checklist when a credential leak happens?\n\n#aws\n#cloudcomputing\n#cloudsecurity\n#infrastructureascode\n#devlife\n#cybersecurity",
+  "imagePrompt": "A photorealistic, cinematic‑style scene centered on an AWS Management Console screen displayed on a sleek laptop. The console shows the “Access keys” page with one key highlighted in red and a bold “Rotate” button being clicked. Reflected in the laptop’s glass is a transparent overlay of a CloudTrail timeline graphic pinpointing recent API calls, while ghosted icons of an S3 bucket, an EC2 instance, and a Lambda function hover nearby, each with a subtle red alert ring. The background is a dim, server‑room environment with subtle rack silhouettes, soft blue‑white overhead lighting casting gentle rim light on the laptop. Color palette: dark slate and charcoal for the room, crisp white and AWS orange for the console UI, red accents for alerts. Perspective: slightly low‑angle over‑the‑shoulder view, focusing on the hands‑free laptop screen, conveying rapid incident response.",
+  "draftMessageId": 229
 }

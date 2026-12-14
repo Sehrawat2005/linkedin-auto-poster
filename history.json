@@ -47,10 +47,10 @@
     "50760065",
     "50757264",
     "50776736",
-    "50850668"
+    "50850668",
+    "50855783"
   ],
   "usedTopics": [
-    "Open‑source LLM inference on AWS Trainium with TrnRT",
     "Serverless peer‑to‑peer multiplayer using Trystero",
     "PowerQueue: free multi‑cloud message queue and its practical implications",
     "MotherDuck now on Azure – what multi‑cloud data lake means for devs",
@@ -89,13 +89,15 @@
     "Why AI workloads on AWS are becoming prime attack surfaces and how to defend them",
     "Cost‑saving tips when migrating homelab CI runners to AWS",
     "Why exposed AI workloads are the hottest attack surface in AWS today",
-    "AI-powered email replies in AWS SES and what it means for marketers and devs"
+    "AI-powered email replies in AWS SES and what it means for marketers and devs",
+    "How to respond fast when an AWS access key is compromised"
   ],
   "usedHashtags": [
     "#devlife",
     "#infrastructureascode",
     "#digitalmarketing",
     "#contentmarketing",
-    "#growthmarketing"
+    "#growthmarketing",
+    "#cybersecurity"
   ]
 }
