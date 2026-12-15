@@ -48,10 +48,10 @@
     "50757264",
     "50776736",
     "50850668",
-    "50855783"
+    "50855783",
+    "50901062"
   ],
   "usedTopics": [
-    "Serverless peer‑to‑peer multiplayer using Trystero",
     "PowerQueue: free multi‑cloud message queue and its practical implications",
     "MotherDuck now on Azure – what multi‑cloud data lake means for devs",
     "Testing Terraform locally with an AWS emulator",
@@ -90,7 +90,8 @@
     "Cost‑saving tips when migrating homelab CI runners to AWS",
     "Why exposed AI workloads are the hottest attack surface in AWS today",
     "AI-powered email replies in AWS SES and what it means for marketers and devs",
-    "How to respond fast when an AWS access key is compromised"
+    "How to respond fast when an AWS access key is compromised",
+    "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security"
   ],
   "usedHashtags": [
     "#devlife",
@@ -98,6 +99,7 @@
     "#digitalmarketing",
     "#contentmarketing",
     "#growthmarketing",
-    "#cybersecurity"
+    "#cybersecurity",
+    "#awslambda"
   ]
 }

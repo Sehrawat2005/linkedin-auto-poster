@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590301,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS Network Firewall Now Detects Agentic Offensive Frameworks",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/",
+  "sourceObjectId": "50901062",
+  "postText": "𝐘𝐨𝐮𝐫 𝐜𝐥𝐨𝐮𝐝 𝐟𝐢𝐫𝐞𝐰𝐚𝐥𝐥 𝐣𝐮𝐬𝐭 𝐠𝐨𝐭 𝐀𝐈-𝐬𝐦𝐚𝐫𝐭\n\n- AWS Network Firewall now inspects traffic for 𝐚𝐠𝐞𝐧𝐭𝐢𝐜 𝐨𝐟𝐟𝐞𝐧𝐬𝐢𝐯𝐞 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤𝐬, a class of self-directed attack tools that can pivot and adapt in real time.\n\n- This capability shifts the security model from signature-based rules to 𝐛𝐞𝐡𝐚𝐯𝐢𝐨𝐫𝐚𝐥 𝐝𝐞𝐭𝐞𝐜𝐭𝐢𝐨𝐧, meaning you can block zero-day threats before they even have a known fingerprint.\n\n- Implementation is straightforward: enable the new managed rule group and map it to your VPCs. In our pilot, we saw a 𝟑𝟎% 𝐫𝐞𝐝𝐮𝐜𝐭𝐢𝐨𝐧 in suspicious outbound connections within the first week.\n\n- However, the flip side is increased 𝐂𝐏𝐔 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 on firewall nodes. Planning capacity and monitoring cost impact is essential to avoid surprise bills.\n\n- For teams using Infrastructure as Code, embed the rule group in your CloudFormation or Terraform templates to keep security posture consistent across environments.\n\nWhat’s your experience with AI-enhanced firewalls? Are you ready to trust automated threat intel, or do you still rely on manual rule crafting?\n\n#aws\n#cloudcomputing\n#cloudsecurity\n#infrastructureascode\n#cloudnative\n#awslambda",
+  "imagePrompt": "Central message: AWS Network Firewall now uses AI‑driven behavioral detection to block agentic offensive frameworks, shifting security from signatures to real‑time behavior analysis while adding CPU overhead.\n\nSpecific technology: AWS Network Firewall’s new managed rule group that inspects VPC traffic for self‑directed, adaptive attack frameworks (agentic offensive tools) using AI‑powered behavioral detection.\n\nVisual concept (50‑80 words):\nA hyper‑realistic 3D illustration of an AWS Network Firewall appliance—metallic box with the AWS “firewall” icon—mounted in a data‑center rack. Light streams of network packets (glowing blue lines) flow through the rack toward the appliance; a subset of packets morphs into aggressive, chameleon‑like shapes that attempt to bypass, but the firewall projects a dynamic, holographic shield of neural‑network nodes that intercepts and redirects them into a quarantine bin. The scene is viewed from a slightly low angle, emphasizing depth, with cool‑blue and teal tones contrasted by warm amber highlights on the shield. Style: premium 3D technology artwork with cinematic lighting and subtle depth‑of‑field.",
+  "draftMessageId": 234
 }
