@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590302,
-  "topic": "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Self-hosted, on-demand VPN that runs in your own AWS account",
-  "sourceUrl": "https://yeahnahvpn.com",
-  "sourceObjectId": "50834510",
-  "postText": "𝐘𝐨𝐮𝐫 𝐨𝐰𝐧 𝐕𝐏𝐍, 𝐧𝐨 𝐭𝐡𝐢𝐫𝐝-𝐩𝐚𝐫𝐭𝐲 𝐠𝐚𝐭𝐞𝐤𝐞𝐞𝐩𝐞𝐫\n\n- Deploying a 𝐬𝐢𝐧𝐠𝐥𝐞-𝐜𝐥𝐢𝐜𝐤 𝐕𝐏𝐍 in a VPC gives engineers instant, encrypted access without relying on corporate firewalls. I built it with CloudFormation and OpenVPN, and the whole stack launches in under five minutes.\n\n- Because the VPN lives inside your AWS account, you retain full IAM control. You can tie user authentication to 𝐀𝐖𝐒 𝐒𝐒𝐎 or 𝐂𝐨𝐠𝐧𝐢𝐭𝐨, and enforce MFA, eliminating credential sprawl.\n\n- Cost stays low: the EC2 instance runs only when connected, and you pay per-hour plus modest data transfer. In my tests, a typical team of 15 saved over $200 /month compared to a static site-to-site appliance.\n\n- Security posture improves dramatically. Traffic never leaves the AWS backbone, and you can attach 𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐅𝐢𝐫𝐞𝐰𝐚𝐥𝐥 policies directly to the VPN subnet, catching threats before they reach workloads.\n\n- The real win is agility. Need a temporary VPN for a contractor? Spin it up, hand over a pre-signed URL, and tear it down when the project ends-no ticket queues.\n\nWhat’s your biggest pain point with remote network access?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#networksecurity\n#devlife",
-  "imagePrompt": "A sleek, photorealistic 3‑D render of an AWS EC2 instance shaped like a compact metal server box, its front panel glowing with a subtle green “ON” indicator. The box sits inside a translucent, stylized VPC diagram: floating, semi‑transparent cuboid representing a VPC, with a thin line‑drawn subnet labeled “VPN Subnet” that connects the EC2 box to a cluster of smaller server icons (RDS, Lambda) inside the same VPC. Hovering above the EC2 box, a glowing key‑shaped lock icon is tethered to the AWS IAM badge, symbolizing SSO/MFA control. The background shows a faint outline of the AWS cloud logo made of network‑cable strands, emphasizing traffic staying within the AWS backbone. Light comes from a cool, directional source at 45°, casting soft highlights on the metal case and creating subtle reflections on the VPC’s glass surfaces. Color palette: deep navy blues, slate grays, with accents of emerald green and amber for the lock and “ON” light. Style: premium photorealistic technology illustration with clear, recognizable AWS infrastructure elements.",
-  "draftMessageId": 239
+  "status": "idle",
+  "telegramOffset": 249590303,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
