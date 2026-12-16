@@ -49,10 +49,10 @@
     "50776736",
     "50850668",
     "50855783",
-    "50901062"
+    "50901062",
+    "50834510"
   ],
   "usedTopics": [
-    "PowerQueue: free multi‑cloud message queue and its practical implications",
     "MotherDuck now on Azure – what multi‑cloud data lake means for devs",
     "Testing Terraform locally with an AWS emulator",
     "AI agents testing website security – insights from a live demo",
@@ -91,7 +91,8 @@
     "Why exposed AI workloads are the hottest attack surface in AWS today",
     "AI-powered email replies in AWS SES and what it means for marketers and devs",
     "How to respond fast when an AWS access key is compromised",
-    "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security"
+    "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security",
+    "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security"
   ],
   "usedHashtags": [
     "#devlife",
@@ -100,6 +101,7 @@
     "#contentmarketing",
     "#growthmarketing",
     "#cybersecurity",
-    "#awslambda"
+    "#awslambda",
+    "#devlife"
   ]
 }
