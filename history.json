@@ -50,10 +50,10 @@
     "50850668",
     "50855783",
     "50901062",
-    "50834510"
+    "50834510",
+    "50931036"
   ],
   "usedTopics": [
-    "MotherDuck now on Azure – what multi‑cloud data lake means for devs",
     "Testing Terraform locally with an AWS emulator",
     "AI agents testing website security – insights from a live demo",
     "Security risks of granting AI agents OS-level access",
@@ -92,7 +92,8 @@
     "AI-powered email replies in AWS SES and what it means for marketers and devs",
     "How to respond fast when an AWS access key is compromised",
     "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security",
-    "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security"
+    "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security",
+    "Exploring the emerging AI‑native cloud infrastructure paradigm and its impact on dev teams"
   ],
   "usedHashtags": [
     "#devlife",
@@ -102,6 +103,7 @@
     "#growthmarketing",
     "#cybersecurity",
     "#awslambda",
-    "#devlife"
+    "#devlife",
+    "#infrastructureascode"
   ]
 }
