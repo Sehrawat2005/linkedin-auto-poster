@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590304,
-  "topic": "AI‑assisted supply‑chain attacks on CI pipelines and how to harden secret management",
-  "category": "software engineering",
-  "source": "discovery",
-  "sourceTitle": "Julia CI secrets compromised by AI-assisted attacker (AWS, PyPI, signing keys)",
-  "sourceUrl": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
-  "sourceObjectId": "50923959",
-  "postText": "𝐘𝐨𝐮𝐫 𝐂𝐈 𝐬𝐞𝐜𝐫𝐞𝐭𝐬 𝐣𝐮𝐬𝐭 𝐠𝐨𝐭 𝐚 𝐧𝐞𝐰 𝐀𝐈 𝐚𝐝𝐯𝐞𝐫𝐬𝐚𝐫𝐲\n\n- The recent 𝐉𝐮𝐥𝐢𝐚 𝐂𝐈 𝐛𝐫𝐞𝐚𝐜𝐡 showed that attackers can combine large-language models with public package metadata to infer signing keys and AWS credentials. It’s a reminder that secret leakage isn’t just a human error problem anymore.\n\n- AI can automate credential guessing at scale, using patterns from open-source repos, build logs, and even error messages. That means the traditional “review-only-once” approach is insufficient; you need continuous, automated detection of anomalous secret usage.\n\n- Implement 𝐬𝐞𝐜𝐫𝐞𝐭 𝐫𝐨𝐭𝐚𝐭𝐢𝐨𝐧 tied to immutable pipeline artefacts. Store keys in a dedicated vault (e.g., AWS Secrets Manager) and enforce short TTLs, so even if an AI model extracts a token, it expires before it can be weaponized.\n\n- Add a 𝐧𝐨𝐢𝐬𝐞-𝐟𝐢𝐥𝐭𝐞𝐫𝐢𝐧𝐠 𝐥𝐚𝐲𝐞𝐫 to your CI logs: scrub any token-like strings before they hit public repositories or CI artefact caches. Tools like TruffleHog or GitGuardian can be run as a pre-commit hook and as a post-build scan.\n\n- Finally, treat AI-assisted attacks as a new attack surface: run red-team simulations where a language model tries to reconstruct secrets from your codebase. The insights will guide tighter policies.\n\nWhat steps are you taking to future-proof your CI pipelines against AI-driven threats?\n\n#softwareengineering\n#devlife\n#codequality\n#cloudsecurity\n#aws\n#secretmanagement",
-  "imagePrompt": "A premium 3D illustration centered on a transparent, high‑tech vault door shaped like the AWS Secrets Manager logo, slightly ajar to reveal a glowing, stylized secret token (a short alphanumeric string) inside. In front of the vault sits a modern CI/CD pipeline diagram rendered as a sleek, metallic rail with glowing nodes labeled “build”, “test”, “deploy”. One node is being scanned by a robotic arm holding a laser‑like sensor that emits a faint, red‑orange pulse toward the vault, symbolizing AI‑driven secret hunting. Beside the pipeline, a rotating gear labeled “rotation” displays a tiny clock icon, indicating short TTL. The background shows a clean server rack wall with subtle blue data‑flow lines, emphasizing cloud infrastructure. Soft rim lighting highlights the vault and pipeline, with a cool‑blue and steely‑gray palette punctuated by the vault’s amber glow. The composition uses a slightly low‑angle perspective to give depth and focus on the vault as the focal point, conveying the need to lock down secrets against AI‑assisted attacks.",
-  "draftMessageId": 249
+  "status": "idle",
+  "telegramOffset": 249590305,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
