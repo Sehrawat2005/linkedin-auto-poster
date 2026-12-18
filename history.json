@@ -51,10 +51,10 @@
     "50855783",
     "50901062",
     "50834510",
-    "50931036"
+    "50931036",
+    "50923959"
   ],
   "usedTopics": [
-    "Testing Terraform locally with an AWS emulator",
     "AI agents testing website security – insights from a live demo",
     "Security risks of granting AI agents OS-level access",
     "AI-augmented workflow of a Microsoft principal software engineering manager",
@@ -93,7 +93,8 @@
     "How to respond fast when an AWS access key is compromised",
     "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security",
     "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security",
-    "Exploring the emerging AI‑native cloud infrastructure paradigm and its impact on dev teams"
+    "Exploring the emerging AI‑native cloud infrastructure paradigm and its impact on dev teams",
+    "AI‑assisted supply‑chain attacks on CI pipelines and how to harden secret management"
   ],
   "usedHashtags": [
     "#devlife",
@@ -104,6 +105,7 @@
     "#cybersecurity",
     "#awslambda",
     "#devlife",
-    "#infrastructureascode"
+    "#infrastructureascode",
+    "#secretmanagement"
   ]
 }
