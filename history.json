@@ -52,10 +52,10 @@
     "50901062",
     "50834510",
     "50931036",
-    "50923959"
+    "50923959",
+    "50935653"
   ],
   "usedTopics": [
-    "AI agents testing website security – insights from a live demo",
     "Security risks of granting AI agents OS-level access",
     "AI-augmented workflow of a Microsoft principal software engineering manager",
     "Hardware‑enforced isolation for EKS pods with AWS Nitro Sandboxes",
@@ -94,7 +94,8 @@
     "How AWS Network Firewall’s new detection of agentic offensive frameworks raises the bar for cloud security",
     "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security",
     "Exploring the emerging AI‑native cloud infrastructure paradigm and its impact on dev teams",
-    "AI‑assisted supply‑chain attacks on CI pipelines and how to harden secret management"
+    "AI‑assisted supply‑chain attacks on CI pipelines and how to harden secret management",
+    "Why the recent AWS Network Firewall egress filtering bypass matters for zero‑trust design"
   ],
   "usedHashtags": [
     "#devlife",
@@ -106,6 +107,12 @@
     "#awslambda",
     "#devlife",
     "#infrastructureascode",
-    "#secretmanagement"
+    "#secretmanagement",
+    "#aws",
+    "#cloudcomputing",
+    "#cloudsecurity",
+    "#infrastructureascode",
+    "#networksecurity",
+    "#zerotrust"
   ]
 }
