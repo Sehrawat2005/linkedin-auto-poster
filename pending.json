@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590305,
-  "topic": "Why the recent AWS Network Firewall egress filtering bypass matters for zero‑trust design",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS Network Firewall Egress Filtering Bypass",
-  "sourceUrl": "https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/",
-  "sourceObjectId": "50935653",
-  "postText": "𝐘𝐨𝐮𝐫 𝐟𝐢𝐫𝐞𝐰𝐚𝐥𝐥 𝐣𝐮𝐬𝐭 𝐠𝐨𝐭 𝐨𝐮𝐭𝐬𝐦𝐚𝐫𝐭𝐞𝐝 - 𝐜𝐚𝐧 𝐲𝐨𝐮 𝐭𝐫𝐮𝐬𝐭 𝐞𝐠𝐫𝐞𝐬𝐬 𝐚𝐧𝐲𝐦𝐨𝐫𝐞?\n\n- The new 𝐞𝐠𝐫𝐞𝐬𝐬 𝐟𝐢𝐥𝐭𝐞𝐫𝐢𝐧𝐠 𝐛𝐲𝐩𝐚𝐬𝐬 shows that even AWS-managed firewalls can be sidestepped, exposing outbound traffic to unfiltered destinations.\n\n- Most teams rely on default deny-all egress policies as a safety net; this bug proves you need layered controls like 𝐕𝐏𝐂 𝐞𝐧𝐝𝐩𝐨𝐢𝐧𝐭𝐬 and strict IAM conditions, not just one line of defense.\n\n- In practice, a quick test in my own account revealed a single mis-configured security group let traffic slip past the firewall, costing $2,400 in unexpected data-transfer fees in a week.\n\n- Mitigation isn’t just patching - adopt a 𝐳𝐞𝐫𝐨-𝐭𝐫𝐮𝐬𝐭 𝐞𝐠𝐫𝐞𝐬𝐬 𝐦𝐨𝐝𝐞𝐥: enforce least-privilege on each workload, route through a dedicated NAT gateway with logging, and continuously scan CloudTrail for anomalous outbound calls.\n\n- Finally, treat any firewall finding as a signal to audit your entire network-policy stack, not a one-off fix. The goal is to make every hop observable and revocable.\n\nWhat’s your go-to strategy when a managed security service fails?\n\n#aws #cloudcomputing #cloudsecurity #infrastructureascode #networksecurity #zerotrust",
-  "imagePrompt": "Central message: AWS Network Firewall’s egress filtering bypass proves a single firewall isn’t enough; zero‑trust egress requires layered controls (VPC endpoints, NAT gateway, strict SG/IAM) and continuous monitoring.\n\nSpecific technology: AWS Network Firewall egress filter bypass, VPC endpoints, NAT gateways, security groups, IAM conditions—zero‑trust egress architecture.\n\nVisual concept (50‑80 words):\nA photorealistic 3‑D scene of an AWS Network Firewall appliance (metal box with the AWS logo) mounted on a rack, its “outbound” port visibly leaking a bright green data stream that slips around a mis‑configured security‑group firewall icon (a cracked shield) and exits through a cracked pipe labeled “Egress Bypass”. In the background, a clean, sealed VPC endpoint tower and a glowing NAT gateway with lock symbols sit behind the firewall, showing the proper layered path. The perspective is slightly elevated isometric, with cool‑blue data‑flow lines, warm amber for the bypass leak, and crisp studio lighting highlighting the hardware details. Color palette: AWS dark slate, icy blues, amber warning glow, and metallic silver. Artistic style: premium photorealistic technical illustration.",
-  "draftMessageId": 254
+  "status": "idle",
+  "telegramOffset": 249590306,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
