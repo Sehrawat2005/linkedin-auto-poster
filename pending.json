@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590306,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Deploying SaaS directly into customer AWS accounts – a win‑win for security and ops",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Show HN: Deployz – Deploy your SaaS in your customers' AWS accounts",
+  "sourceUrl": "https://deployz.dev/",
+  "sourceObjectId": "50931389",
+  "postText": "𝐖𝐡𝐚𝐭 𝐢𝐟 𝐲𝐨𝐮 𝐜𝐨𝐮𝐥𝐝 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 𝐲𝐨𝐮𝐫 𝐒𝐚𝐚𝐒 𝐢𝐧𝐬𝐢𝐝𝐞 𝐞𝐚𝐜𝐡 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫’𝐬 𝐀𝐖𝐒 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐰𝐢𝐭𝐡 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞 𝐜𝐥𝐢𝐜𝐤?\n\n- By using 𝐀𝐖𝐒 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 𝐓𝐨𝐰𝐞𝐫 and cross-account IAM roles, you can spin up a fully isolated stack in the client’s account, eliminating data residency concerns.\n- This approach shifts the attack surface: the provider no longer holds the data, and the customer retains governance, yet you still deliver updates through 𝐂𝐨𝐝𝐞𝐏𝐢𝐩𝐞𝐥𝐢𝐧𝐞 pipelines that target the remote account.\n- Billing becomes transparent-customers see the exact 𝐄𝐂𝟐 and 𝐑𝐃𝐒 usage on their own bill, reducing disputes and simplifying cost allocation.\n- Operational overhead drops because you don’t need to manage a shared VPC or NAT gateways; each tenant’s environment is self-contained and can be torn down with a single CloudFormation stack.\n- The trade-off is tighter CI/CD permissions and the need for a robust 𝐜𝐫𝐨𝐬𝐬-𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐚𝐮𝐝𝐢𝐭 strategy, but tools like AWS Config Aggregator make compliance monitoring feasible.\n\nReady to try a customer-owned deployment model? How would it change your SaaS pricing or support model?\n\n#aws\n#cloudnative\n#infrastructureascode\n#awscloudpractitioner\n#multicloud\n#serverlessarchitecture",
+  "imagePrompt": "Central message: Deploying a SaaS product directly into each customer’s own AWS account using Control Tower and cross‑account IAM roles gives better security, data residency, and operational efficiency.\n\nSpecific technology: AWS Control Tower‑provisioned landing zone, cross‑account IAM roles, CloudFormation stack, EC2 & RDS resources, CodePipeline CI/CD targeting a remote account, and AWS Config Aggregator for audit.\n\nVisual concept (50‑80 words):\n\nA premium 3D illustration showing a sleek, semi‑transparent AWS Control Tower “control panel” console floating above a stylized AWS account skyline. In the foreground, a single golden key (representing the cross‑account IAM role) inserts into a locked, metallic EC2 server rack and an adjacent RDS database cabinet, both labeled with the customer’s account ID. A bright CodePipeline ribbon winds from the provider’s data‑center tower to the rack, depositing tiny “cloud‑formation” bricks that build the stack. Soft, cool‑blue ambient lighting with accents of amber from the key, realistic shadows, and a clean, tech‑savvy color palette (blue, teal, gray, gold). Style: photorealistic technical architecture visualization with depth‑of‑field focus on the key‑to‑resource connection.",
+  "draftMessageId": 259
 }

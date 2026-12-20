@@ -53,10 +53,10 @@
     "50834510",
     "50931036",
     "50923959",
-    "50935653"
+    "50935653",
+    "50931389"
   ],
   "usedTopics": [
-    "Security risks of granting AI agents OS-level access",
     "AI-augmented workflow of a Microsoft principal software engineering manager",
     "Hardware‑enforced isolation for EKS pods with AWS Nitro Sandboxes",
     "Why the “boring” future of software engineering matters",
@@ -95,7 +95,8 @@
     "Running a self‑hosted, on‑demand VPN inside your own AWS account to tighten remote access security",
     "Exploring the emerging AI‑native cloud infrastructure paradigm and its impact on dev teams",
     "AI‑assisted supply‑chain attacks on CI pipelines and how to harden secret management",
-    "Why the recent AWS Network Firewall egress filtering bypass matters for zero‑trust design"
+    "Why the recent AWS Network Firewall egress filtering bypass matters for zero‑trust design",
+    "Deploying SaaS directly into customer AWS accounts – a win‑win for security and ops"
   ],
   "usedHashtags": [
     "#devlife",
@@ -113,6 +114,7 @@
     "#cloudsecurity",
     "#infrastructureascode",
     "#networksecurity",
-    "#zerotrust"
+    "#zerotrust",
+    "#serverlessarchitecture"
   ]
 }
