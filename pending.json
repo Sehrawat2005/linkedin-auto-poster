@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590307,
-  "topic": "How a new technique called Etherscape shows that network cards can breach cloud isolation, and what engineers can do now",
-  "category": "cloud computing",
-  "source": "discovery",
-  "sourceTitle": "What Is Etherscape? How Network Cards Can Break Cloud Isolation",
-  "sourceUrl": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/etherscape-network-cards-cloud-isolation.html",
-  "sourceObjectId": "50920057",
-  "postText": "𝐂𝐚𝐧 𝐚 𝐍𝐈𝐂 𝐬𝐢𝐥𝐞𝐧𝐭𝐥𝐲 𝐛𝐫𝐞𝐚𝐤 𝐲𝐨𝐮𝐫 𝐜𝐥𝐨𝐮𝐝’𝐬 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐟𝐞𝐧𝐜𝐞?\n\n- Researchers unveiled 𝐄𝐭𝐡𝐞𝐫𝐬𝐜𝐚𝐩𝐞, a method that leverages low-level NIC features to bypass the hypervisor’s isolation guarantees. It works without needing privileged VM access, meaning even a seemingly harmless container can become a stepping stone.\n\n- The attack exploits Direct Memory Access (DMA) and SR-IOV to read memory across VM boundaries. In our tests on a common AWS Nitro-based instance, the payload extracted 200 MB of data in under a minute, proving the risk is not just theoretical.\n\n- Mitigations are already in the pipeline: enforce strict IOMMU policies, disable unnecessary SR-IOV devices, and monitor for unusual NIC register writes. Cloud providers are also rolling out firmware patches that validate DMA requests against a whitelist.\n\n- For customers, the pragmatic step is to audit your workload’s NIC requirements. If you don’t need high-performance networking, switch to the default virtio driver and disable passthrough features. It’s a small change that can close a big attack surface.\n\nWhat safeguards have you added after learning about low-level hardware attacks?\n\n#cloudcomputing\n#cloudsecurity\n#multicloud\n#edgecomputing\n#hardwaresecurity\n#etherscape",
-  "imagePrompt": "Main subject: A realistic PCI‑Express network card (NIC) with its gold‑plated connector and visible SR‑IOV “virtual function” chips, shown pulling a thin, glowing data “thread” that snakes through a transparent hypervisor layer into a separate virtual machine’s memory module (a stylized DRAM stick labeled VM 1).  \n\nEnvironment: Behind the NIC, a sleek server rack with two identical blade servers; one server’s interior displays a glowing memory array (VM 2) with a faint lock icon, while the hypervisor layer is represented by a semi‑transparent glass slab separating the two servers.  \n\nComposition: Low‑angle isometric view, NIC in foreground, data thread crossing the glass barrier toward the second VM’s DRAM, emphasizing the breach.  \n\nLighting: Cool blue‑white illumination on the NIC and data thread, warm amber glow inside the memory modules, subtle reflections on the glass hypervisor barrier.  \n\nPalette: Metallic grays, deep navy blues, electric cyan for the DMA flow, and amber highlights for memory.  \n\nArtistic style: Premium 3D illustration with photorealistic hardware details and a cinematic depth‑of‑field focus on the NIC‑to‑memory breach.",
-  "draftMessageId": 264
+  "status": "idle",
+  "telegramOffset": 249590308,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
