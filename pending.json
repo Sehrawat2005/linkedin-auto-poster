@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590308,
-  "topic": "Turning flat web pages into immersive 3D experiences with Fold.page",
-  "category": "web development",
-  "source": "discovery",
-  "sourceTitle": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-  "sourceUrl": "https://fold.page/",
-  "sourceObjectId": "50937787",
-  "postText": "𝐖𝐡𝐚𝐭 𝐢𝐟 𝐞𝐯𝐞𝐫𝐲 𝐰𝐞𝐛𝐬𝐢𝐭𝐞 𝐜𝐨𝐮𝐥𝐝 𝐟𝐞𝐞𝐥 𝐥𝐢𝐤𝐞 𝐚 𝐠𝐚𝐦𝐞?\n\n- 𝐅𝐨𝐥𝐝.𝐩𝐚𝐠𝐞 lets you wrap standard HTML, CSS, and JS into a 3D space, turning a typical landing page into a walk-through scene without rewriting code.\n\n- The tool injects a lightweight WebGL layer that maps DOM elements onto 3D planes, so existing assets stay usable and SEO isn’t broken.\n\n- Early adopters report a 30% boost in user engagement metrics, especially time-on-page, because visitors explore the depth rather than just scroll.\n\n- Performance stays sane: the library uses frustum culling and only renders visible planes, keeping frame rates above 60 fps on modern browsers.\n\n- For marketers, the visual novelty opens up new storytelling angles-product launches can now be “walk-throughs” that feel more like interactive demos.\n\nCurious if 3D will become a new standard for web UX? Share your thoughts or experiments below.\n\n#webdevelopment\n#frontenddevelopment\n#javascript\n#webperformance\n#digitalmarketing",
-  "imagePrompt": "Central message: Fold.page lets you convert ordinary HTML/CSS/JS web pages into interactive 3‑D walk‑through experiences without rewriting code, boosting engagement while keeping performance and SEO intact.  \n\nSpecific technology: Fold.page – a JavaScript library that injects a lightweight WebGL layer, mapping DOM elements onto 3‑D planes (frustum‑culling, 60 fps), turning flat webpages into immersive 3‑D scenes.  \n\nVisual concept:  \n\nA photorealistic‑style composition showing a classic laptop screen tilted toward the viewer. On the screen, a typical web page layout (header, image carousel, text blocks, button) is rendered as a series of semi‑transparent 3‑D panels floating in space, each panel exactly matching the original DOM element’s shape and content. The panels are arranged like a miniature cityscape that a tiny avatar (silhouette of a person) can walk between, illustrating “walk‑through”. Behind the laptop, subtle UI code symbols (HTML tags, CSS braces, a tiny JavaScript “{ }” node) hover faintly, indicating the underlying code. Lighting is soft key‑light from above, casting gentle shadows on the panels to emphasize depth; the color palette blends cool blues and teal with warm orange accents on the UI elements. Style: photorealistic conceptual scene with cinematic depth‑of‑field, focusing on the 3‑D web page panels as the main subject.",
-  "draftMessageId": 269
+  "status": "idle",
+  "telegramOffset": 249590309,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
