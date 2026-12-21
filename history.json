@@ -54,10 +54,10 @@
     "50931036",
     "50923959",
     "50935653",
-    "50931389"
+    "50931389",
+    "50920057"
   ],
   "usedTopics": [
-    "AI-augmented workflow of a Microsoft principal software engineering manager",
     "Hardware‑enforced isolation for EKS pods with AWS Nitro Sandboxes",
     "Why the “boring” future of software engineering matters",
     "Transitioning from web development to embedded/firmware engineering",
@@ -96,7 +96,8 @@
     "Exploring the emerging AI‑native cloud infrastructure paradigm and its impact on dev teams",
     "AI‑assisted supply‑chain attacks on CI pipelines and how to harden secret management",
     "Why the recent AWS Network Firewall egress filtering bypass matters for zero‑trust design",
-    "Deploying SaaS directly into customer AWS accounts – a win‑win for security and ops"
+    "Deploying SaaS directly into customer AWS accounts – a win‑win for security and ops",
+    "How a new technique called Etherscape shows that network cards can breach cloud isolation, and what engineers can do now"
   ],
   "usedHashtags": [
     "#devlife",
@@ -115,6 +116,7 @@
     "#infrastructureascode",
     "#networksecurity",
     "#zerotrust",
-    "#serverlessarchitecture"
+    "#serverlessarchitecture",
+    "#etherscape"
   ]
 }
