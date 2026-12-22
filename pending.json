@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590309,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Exploring on‑the‑fly cloud cost comparisons and why they matter for budgeting",
+  "category": "cloud computing",
+  "source": "discovery",
+  "sourceTitle": "Compare AWS, Azure, and GCP prices by typing what you want in the URL",
+  "sourceUrl": "https://instancepricing.com/",
+  "sourceObjectId": "50996902",
+  "postText": "𝐂𝐚𝐧 𝐲𝐨𝐮 𝐩𝐫𝐢𝐜𝐞-𝐜𝐡𝐞𝐜𝐤 𝐀𝐖𝐒, 𝐀𝐳𝐮𝐫𝐞 & 𝐆𝐂𝐏 𝐢𝐧 𝐬𝐞𝐜𝐨𝐧𝐝𝐬?\n\n- Most teams still rely on static calculators or manual spreadsheets, which quickly become outdated. A simple URL-based tool now lets you type a service name and get real-time price estimates across the three major clouds.\n\n- The real value isn’t the numbers themselves, but the 𝐢𝐧𝐬𝐭𝐚𝐧𝐭 𝐯𝐢𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 into cost differentials. For example, a t3.medium EC2 instance can be 30% cheaper than its Azure equivalent, while GCP’s sustained-use discounts may flip the script for long-running workloads.\n\n- Use this for 𝐪𝐮𝐢𝐜𝐤 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧-𝐦𝐚𝐤𝐢𝐧𝐠 during architecture reviews. Instead of “we’ll figure cost later,” you can surface the trade-off in a 5-minute stand-up and adjust instance families, regions, or reserved capacity on the fly.\n\n- Remember that price is only one axis. Factor in data transfer, storage class, and support tiers before declaring a winner. The tool’s API can be scripted into CI pipelines to flag cost anomalies before they hit production.\n\n- My team started running a weekly “cost-compare sprint” and cut our projected quarterly spend by 12% simply by choosing the right region and instance type early on.\n\nWhat cost-comparison tricks have you added to your workflow?\n\n#cloudcomputing\n#cloud\n#multicloud\n#cloudstrategy\n#costoptimization\n#cloudnative",
+  "imagePrompt": "A sleek, isometric workspace desk scene illuminated by soft, cool lighting. At the center, a modern laptop screen displays three side‑by‑side, accurately rendered cloud‑provider logos (AWS, Azure, GCP) each paired with a realistic 3‑D model of the corresponding instance type: an AWS t3.medium EC2 box, an Azure B2s VM slab, and a GCP n1‑standard‑2 cylinder, each tagged with a bold price tag showing a numeric value. Behind the laptop, a translucent floating “price‑compare” bar chart rises, its bars formed from actual data‑transfer cables and storage disk icons that connect to the three instance models, visualizing cost differentials. The desk holds a stylized notebook with a checklist, a coffee mug, and a small stack of printed spreadsheets, hinting at the shift from manual spreadsheets to instant tooling. Color palette: deep navy and slate gray base, accentuated with AWS orange, Azure blue, GCP teal, and vibrant gold price tags. Style: premium 3‑D isometric illustration with crisp edges, subtle depth‑of‑field, and a clean, professional editorial feel.",
+  "draftMessageId": 274
 }

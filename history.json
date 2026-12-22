@@ -56,10 +56,10 @@
     "50935653",
     "50931389",
     "50920057",
-    "50937787"
+    "50937787",
+    "50996902"
   ],
   "usedTopics": [
-    "Why the “boring” future of software engineering matters",
     "Transitioning from web development to embedded/firmware engineering",
     "Evolving software engineering interview practices",
     "Using ExtendDB 1.0 as an open‑source DynamoDB‑compatible layer for cost‑effective dev and CI",
@@ -98,7 +98,8 @@
     "Why the recent AWS Network Firewall egress filtering bypass matters for zero‑trust design",
     "Deploying SaaS directly into customer AWS accounts – a win‑win for security and ops",
     "How a new technique called Etherscape shows that network cards can breach cloud isolation, and what engineers can do now",
-    "Turning flat web pages into immersive 3D experiences with Fold.page"
+    "Turning flat web pages into immersive 3D experiences with Fold.page",
+    "Exploring on‑the‑fly cloud cost comparisons and why they matter for budgeting"
   ],
   "usedHashtags": [
     "#devlife",
@@ -119,6 +120,7 @@
     "#zerotrust",
     "#serverlessarchitecture",
     "#etherscape",
-    "#digitalmarketing"
+    "#digitalmarketing",
+    "#cloudnative"
   ]
 }
