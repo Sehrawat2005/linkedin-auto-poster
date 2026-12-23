@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590310,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "How STMicroelectronics' multibillion AWS laser‑chip deal could reshape datacenter performance and cost",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "STMicroelectronics strikes multibillion AWS deal for datacenter laser chips",
+  "sourceUrl": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+  "sourceObjectId": "50917141",
+  "postText": "𝐃𝐚𝐭𝐚𝐜𝐞𝐧𝐭𝐞𝐫 𝐥𝐚𝐬𝐞𝐫𝐬 𝐚𝐫𝐞 𝐚𝐛𝐨𝐮𝐭 𝐭𝐨 𝐛𝐞𝐜𝐨𝐦𝐞 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐆𝐏𝐔\n\n- 𝐒𝐓𝐌𝐢𝐜𝐫𝐨𝐞𝐥𝐞𝐜𝐭𝐫𝐨𝐧𝐢𝐜𝐬 just sealed a multibillion-dollar partnership with AWS to ship laser-based optical chips for its data centers. These chips promise sub-nanosecond latency between racks, cutting the traditional copper bottleneck.\n\n- For developers, this means tighter feedback loops for real-time analytics and AI inference. When your training job no longer stalls on inter-node traffic, you can shave hours off a week-long run.\n\n- From a cost perspective, the optical layer reduces power draw per bit transferred. Early estimates suggest up to 𝟑𝟎% 𝐥𝐨𝐰𝐞𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐬𝐭𝐬 for high-throughput workloads, which directly improves your cloud bill.\n\n- The move also pushes the cloud edge closer to the silicon frontier. Teams can start experimenting with 𝐩𝐡𝐨𝐭𝐨𝐧𝐢𝐜 𝐀𝐏𝐈𝐬 on AWS, building services that exploit ultra-low latency for video streaming, financial tick data, or distributed simulations.\n\n- Finally, this partnership signals a broader shift: cloud providers are now co-creating hardware, not just buying it. As a software team, staying aware of these roadmaps lets you future-proof your architectures before the next hardware wave hits.\n\nWhat photonic-ready use case are you most excited to prototype on AWS?\n\n#aws\n#cloudcomputing\n#cloudnative\n#awslambda\n#cloudarchitecture\n#photoniccomputing",
+  "imagePrompt": "A hyper‑realistic 3D illustration of an AWS data‑center aisle at night, centered on a sleek, rectangular photonic optical transceiver module branded with subtle STMicroelectronics markings. The module glows with a thin, blue‑white laser beam that exits a micro‑lens array and threads through a clear, insulated cable to an identical module in the next rack, visually demonstrating sub‑nanosecond inter‑rack link. Around the modules, standard 19‑inch server racks are populated with typical blade servers, their front panels dimly lit. The perspective is a slightly elevated, diagonal view that leads the eye along the laser‑filled cable pathway, emphasizing the low‑latency connection. Cool, muted navy and steel tones dominate, punctuated by the bright laser glow and subtle amber highlights from server LEDs. Style: premium photorealistic technical illustration with cinematic lighting, showing realistic textures of silicon, metal, and fiber‑optic components.",
+  "draftMessageId": 279
 }
