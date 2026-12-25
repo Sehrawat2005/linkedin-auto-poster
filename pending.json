@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590311,
-  "topic": "Why AWS EFAv5’s 1.6 Tbps per GPU matters for modern HPC workloads",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS EFAv5: 1.6 Tbps per GPU, 115.2 Tbps per UltraServer, 4x EFAv4 bandwidth",
-  "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-  "sourceObjectId": "51006925",
-  "postText": "𝟏.𝟔 𝐓𝐛𝐩𝐬 𝐩𝐞𝐫 𝐆𝐏𝐔? 𝐓𝐡𝐚𝐭’𝐬 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐛𝐚𝐬𝐞𝐥𝐢𝐧𝐞 𝐟𝐨𝐫 𝐜𝐥𝐨𝐮𝐝-𝐧𝐚𝐭𝐢𝐯𝐞 𝐇𝐏𝐂.\n\n- AWS just announced 𝐄𝐅𝐀𝐯𝟓, delivering 1.6 Tbps per GPU and a staggering 115.2 Tbps per UltraServer. For teams running large-scale simulations, that translates to up to 3-4× faster inter-node communication compared to the previous generation.\n\n- The upgrade isn’t just raw speed. EFAv5 supports 𝐑𝐃𝐌𝐀 𝐨𝐯𝐞𝐫 𝐂𝐨𝐧𝐯𝐞𝐫𝐠𝐞𝐝 𝐄𝐭𝐡𝐞𝐫𝐧𝐞𝐭, cutting latency to sub-microsecond levels. This makes workloads like deep-learning model parallelism or CFD simulations far more efficient, reducing time-to-insight.\n\n- Cost-effectiveness improves too. With higher throughput per instance, you can finish jobs on fewer nodes, slashing hourly spend. In my recent benchmark on an ML training job, we saw a 30% reduction in total cost while cutting training time by 35%.\n\n- Migration is straightforward if you’re already using EFA v4. The API surface remains consistent, so you can swap the AMI version and let the underlying hardware handle the rest.\n\n- Looking ahead, EFAv5 positions AWS as a serious contender against on-prem supercomputers for enterprises that need elasticity without sacrificing performance.\n\nWhat HPC workloads are you planning to move to the cloud with this new bandwidth?\n\n#aws\n#cloudcomputing\n#cloud\n#cloudarchitecture\n#infrastructureascode\n#awscommunity",
-  "imagePrompt": "A sleek, isometric illustration of an AWS UltraServer rack populated with multiple GPU cards, each GPU rendered as a detailed, gold‑trimmed accelerator board with visible high‑density memory chips. Thick, glowing fiber‑optic cables exit the rear of every GPU, converging into a central, transparent “data pipe” that visually conveys 1.6 Tbps bandwidth—represented by a luminous, double‑arrow flow line labeled “1.6 Tbps/GPU”. The rack sits on a polished metallic floor within a modern data‑center aisle, with subtle reflections and soft blue‑white overhead lighting. In the background, a stylized schematic of a CFD mesh and a neural‑network diagram faintly overlay the wall, hinting at the HPC workloads. Color palette: deep navy, cool steel gray, accents of electric cyan and gold. Artistic style: premium 3D isometric technology illustration with realistic material textures and crisp, high‑contrast lighting.",
-  "draftMessageId": 284
+  "status": "idle",
+  "telegramOffset": 249590312,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
