@@ -59,10 +59,10 @@
     "50937787",
     "50996902",
     "50917141",
-    "51006925"
+    "51006925",
+    "50970920"
   ],
   "usedTopics": [
-    "Using ExtendDB 1.0 as an open‑source DynamoDB‑compatible layer for cost‑effective dev and CI",
     "Want to build your own home server with just a Android mobile",
     "Love‑driven development (LDD) as a practical safety lens for AI models",
     "Applying the Bitter Lesson to modern cloud development",
@@ -101,7 +101,8 @@
     "Turning flat web pages into immersive 3D experiences with Fold.page",
     "Exploring on‑the‑fly cloud cost comparisons and why they matter for budgeting",
     "How STMicroelectronics' multibillion AWS laser‑chip deal could reshape datacenter performance and cost",
-    "Why AWS EFAv5’s 1.6 Tbps per GPU matters for modern HPC workloads"
+    "Why AWS EFAv5’s 1.6 Tbps per GPU matters for modern HPC workloads",
+    "Building a low‑cost, on‑demand VPN using AWS Lambda"
   ],
   "usedHashtags": [
     "#devlife",
@@ -125,6 +126,7 @@
     "#digitalmarketing",
     "#cloudnative",
     "#photoniccomputing",
-    "#awscommunity"
+    "#awscommunity",
+    "#networksecurity"
   ]
 }
