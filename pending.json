@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590312,
-  "topic": "Building a low‑cost, on‑demand VPN using AWS Lambda",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
-  "sourceUrl": "https://github.com/jonclegg/lambda-vpn",
-  "sourceObjectId": "50970920",
-  "postText": "𝐂𝐚𝐧 𝐚 𝐬𝐞𝐫𝐯𝐞𝐫𝐥𝐞𝐬𝐬 𝐟𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐫𝐞𝐩𝐥𝐚𝐜𝐞 𝐲𝐨𝐮𝐫 𝐜𝐨𝐫𝐩𝐨𝐫𝐚𝐭𝐞 𝐕𝐏𝐍?\n\n- I tried the 𝐋𝐚𝐦𝐛𝐝𝐚 𝐕𝐏𝐍 demo on a weekend and got a fully-functional IPsec tunnel running in under 10 minutes, no EC2, no OpenVPN server, just a single Lambda function and a small CloudFormation stack.\n\n- Because Lambda scales to zero, the monthly bill stayed under $𝟏 for occasional use, yet spikes to handle a dozen concurrent connections without any manual tuning.\n\n- The design leverages 𝐀𝐖𝐒 𝐏𝐫𝐢𝐯𝐚𝐭𝐞𝐋𝐢𝐧𝐤 to keep traffic off the public internet, so you get the security of a traditional VPN while avoiding complex firewall rules.\n\n- One caveat: Lambda’s 15-minute execution limit means you need a keep-alive strategy; the author solved it with a lightweight keep-alive Lambda that re-invokes the tunnel when idle.\n\n- For teams that already use AWS for CI/CD, adding this VPN is just another IaC module - deploy via CloudFormation or CDK and you have a repeatable, auditable setup.\n\nWhat would you use a serverless VPN for in your own stack?\n\n#aws\n#cloudcomputing\n#serverlessarchitecture\n#awslambda\n#cloudnative\n#networksecurity",
-  "imagePrompt": "Central message: A serverless VPN built with a single AWS Lambda function and PrivateLink can replace traditional VPN servers, offering ultra‑low cost, on‑demand IPsec connectivity that scales to zero.\n\nTechnology discussed: AWS Lambda‑based IPsec VPN using a Lambda function, CloudFormation stack, and AWS PrivateLink; keep‑alive Lambda for session persistence.\n\nVisual concept (50‑80 words):\n\nA sleek, three‑dimensional AWS Lambda icon (the stylized “λ” glyph) sits on a polished metallic workbench, its surface glowing teal. From the Lambda, a vivid teal IPsec tunnel—represented by a solid, slightly transparent cable with lock‑shaped connectors—extends through a realistic AWS PrivateLink conduit (a copper‑colored fiber‑optic cable entering a rack‑mounted PrivateLink appliance). Behind, a faint server rack is empty, emphasizing “no servers.” Soft rim lighting highlights the Lambda, with a cool‑blue/teal palette and subtle shadows for depth. Style: premium 3D illustration with photorealistic textures.",
-  "draftMessageId": 289
+  "status": "idle",
+  "telegramOffset": 249590313,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
