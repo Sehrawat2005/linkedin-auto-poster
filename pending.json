@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590313,
-  "topic": "Using a read‑only scanner to uncover hidden extended‑support fees across AWS, GCP, and Azure",
-  "category": "cloud computing",
-  "source": "discovery",
-  "sourceTitle": "Show HN: Read-only scanner for extended-support fees on AWS, GCP and Azure",
-  "sourceUrl": "https://github.com/XiiOps/xiiops-scanner",
-  "sourceObjectId": "50993693",
-  "postText": "𝐇𝐢𝐝𝐝𝐞𝐧 𝐜𝐥𝐨𝐮𝐝 𝐟𝐞𝐞𝐬 𝐚𝐫𝐞 𝐬𝐢𝐥𝐞𝐧𝐭𝐥𝐲 𝐝𝐫𝐚𝐢𝐧𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐛𝐮𝐝𝐠𝐞𝐭\n\n- A new read-only scanner can enumerate 𝐞𝐱𝐭𝐞𝐧𝐝𝐞𝐝-𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐜𝐡𝐚𝐫𝐠𝐞𝐬 that cloud providers add to legacy services. Most teams never see these line items until the bill arrives.\n\n- By running the tool across 𝐀𝐖𝐒, 𝐆𝐂𝐏, 𝐚𝐧𝐝 𝐀𝐳𝐮𝐫𝐞, you get a unified view of where support contracts are still active, often on resources that should have been de-commissioned years ago.\n\n- The scanner’s output can feed directly into your FinOps dashboard, turning vague “support costs” into concrete, actionable tickets for each service.\n\n- Early adopters report spotting 𝐮𝐩 𝐭𝐨 𝟏𝟓% of monthly cloud spend tied to outdated support agreements, enabling swift renegotiation or migration.\n\n- The biggest win isn’t just cost savings-it's the governance boost. Teams now have a documented audit trail proving they’re not paying for unnecessary premium support.\n\nWhat hidden fees have you uncovered lately, and how did you tackle them?\n\n#cloudcomputing\n#cloudmigration\n#cloudsecurity\n#finops\n#infrastructureascode\n#costoptimization",
-  "imagePrompt": "Central message: A read‑only scanning tool reveals hidden extended‑support fees in AWS, GCP, and Azure, letting FinOps teams turn invisible support charges into actionable cost‑saving tickets.\n\nSpecific technology: A cloud‑resource‑inventory scanner that queries AWS, GCP, Azure APIs in read‑only mode, extracts “extended‑support” line items, and outputs a unified report for FinOps dashboards.\n\nVisual concept (50‑80 words):\n\nA sleek, photorealistic “control console” desk scene, foregrounded by three distinct, high‑detail cloud‑provider logos etched onto transparent acrylic blocks: AWS’s “smiling bucket”, GCP’s multi‑colored “cloud”, Azure’s blue “window”. A metallic scanner device sits between them, its read‑only probe emitting a thin green laser line that sweeps across the blocks, illuminating hidden “$” symbols embedded inside each block’s interior. The background shows a dark data‑center rack with subtle blue ambient light; the palette is cool blues, cloud whites, and vivid green laser accent. Style: premium 3D illustration with realistic lighting and shallow depth‑of‑field.",
-  "draftMessageId": 294
+  "status": "idle",
+  "telegramOffset": 249590314,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
