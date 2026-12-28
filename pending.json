@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590314,
-  "topic": "Why open‑source FinOps calculators are a must‑have for modern cloud teams",
-  "category": "cloud computing",
-  "source": "discovery",
-  "sourceTitle": "Show HN: Open-Source FinOps Calculators (S3, Datadog/SigNoz, LLMs, AWS, UPI)",
-  "sourceUrl": "https://github.com/Deepgarg1/finops-calculators",
-  "sourceObjectId": "51004066",
-  "postText": "𝐒𝐭𝐨𝐩 𝐠𝐮𝐞𝐬𝐬𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐜𝐥𝐨𝐮𝐝 𝐛𝐢𝐥𝐥 - 𝐜𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐞 𝐢𝐭 𝐲𝐨𝐮𝐫𝐬𝐞𝐥𝐟\n\n- Most teams rely on vague AWS Cost Explorer charts; an open-source 𝐅𝐢𝐧𝐎𝐩𝐬 𝐜𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐨𝐫 gives line-item transparency you can trust.\n\n- Tools like the new 𝐒𝟑, 𝐃𝐚𝐭𝐚𝐝𝐨𝐠/𝐒𝐢𝐠𝐍𝐨𝐳, 𝐋𝐋𝐌𝐬 module let you model real-world usage patterns and see cost impact before you spin up resources.\n\n- Because the calculators are 𝐆𝐢𝐭-𝐡𝐨𝐬𝐭𝐞𝐝, you can version-control your cost assumptions alongside your IaC, making budgeting a repeatable part of the CI pipeline.\n\n- Community contributions keep pricing up-to-date with the latest 𝐀𝐖𝐒 discounts, Spot pricing, and regional variations, so you avoid surprise invoices.\n\n- When you embed the calculator in your weekly sprint review, finance and engineering finally speak the same language - leading to faster trade-off decisions.\n\nWhat’s your experience with open-source cost tools? Have they changed how you plan capacity?\n\n#cloudcomputing\n#cloud\n#technology\n#cloudnative\n#costoptimization\n#finops",
-  "imagePrompt": "Main subject: An open‑source FinOps calculator displayed as a transparent, layered 3‑D code repository (Git‑hosted) hovering above a realistic AWS console screen. The calculator is visualized as a sleek, metallic ledger book with pages that morph into lines of JSON/YAML cost‑model code, each line glowing to show line‑item detail.  \n\nEnvironment: In the foreground, a workstation desk with a modern laptop open to a CI/CD pipeline diagram (green arrows linking “IaC”, “Git commit”, “Cost Calc”). Behind the desk, a stylized rack of physical AWS servers (blue‑white LED lit) with visible price tags and spot‑price stickers.  \n\nComposition & perspective: Slightly angled isometric view, focusing on the calculator ledger centered, its pages spilling toward the laptop screen, while the server rack recedes into the background, establishing depth.  \n\nLighting & atmosphere: Cool tech‑blue ambient light from the server rack, warm amber illumination on the ledger pages, subtle rim lighting highlighting the code snippets.  \n\nColor palette: Deep indigo background, electric AWS teal, metallic silver for the ledger, amber‑orange for code highlights, green accents for CI pipeline arrows.  \n\nArtistic style: Premium 3‑D illustration with realistic materials (metal, glass, LED), high detail, and a clean, editorial tech feel that emphasizes transparency and version‑controlled cost modeling.",
-  "draftMessageId": 299
+  "status": "idle",
+  "telegramOffset": 249590315,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
