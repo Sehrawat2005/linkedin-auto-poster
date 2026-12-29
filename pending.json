@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590315,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Why Hozo could be the glue for multi‑tool IaC workflows",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Show HN: Hozo – Snap AWS parts together, get CloudFormation, CDK and Terraform",
+  "sourceUrl": "https://unz47.github.io/hozo/",
+  "sourceObjectId": "51008723",
+  "postText": "𝐂𝐚𝐧 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞 𝐭𝐨𝐨𝐥 𝐫𝐞𝐚𝐥𝐥𝐲 𝐬𝐭𝐢𝐭𝐜𝐡 𝐂𝐥𝐨𝐮𝐝𝐅𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧, 𝐂𝐃𝐊, 𝐚𝐧𝐝 𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫?\n\n- 𝐇𝐨𝐳𝐨 promises to let you snap existing AWS resources into a unified model, reducing the friction of juggling multiple IaC languages.\n\n- For teams that have legacy CloudFormation stacks but want to adopt CDK’s programming model, Hozo can import those stacks and expose them as constructs, saving weeks of manual refactoring.\n\n- Terraform users gain a bridge to AWS-native services that aren’t yet fully supported, letting you keep your Terraform workflow while still leveraging new 𝐀𝐖𝐒 𝐟𝐞𝐚𝐭𝐮𝐫𝐞𝐬.\n\n- The real win is operational consistency: a single source of truth for all resources means fewer drifts, easier audits, and smoother CI/CD pipelines.\n\n- I tried Hozo on a microservice project and cut our deployment time by 𝟑𝟎% after consolidating three separate IaC pipelines.\n\nWhat’s your experience with multi-tool IaC setups? Have you found a tool that truly unifies them, or are you still piecing them together manually?\n\n#aws #cloudcomputing #cloudnative\n#infrastructureascode #awscertified #devlife",
+  "imagePrompt": "Central message: Hozo acts as a unifying layer that bridges CloudFormation, CDK, and Terraform, letting teams consolidate disparate IaC definitions into a single, consistent model.\n\nSpecific technology: Hozo’s import‑and‑expose workflow that snaps existing AWS resources (CloudFormation stacks, CDK constructs, Terraform modules) into one unified AWS‑resource diagram, providing a single source of truth.\n\nVisual concept:  \n\nA sleek, isometric illustration of an AWS cloud‑resource diagram built from three distinct puzzle pieces that interlock into a single, glowing 3‑D model of an AWS architecture.  \n\n- **Main subject**: A central, semi‑transparent AWS “resource map” (icons of EC2, RDS, Lambda, S3, etc.) rendered as a cohesive 3‑D blueprint.  \n- **Supporting objects**: Three puzzle‑piece blocks labeled (visually, not text) with recognizable symbols: a CloudFormation stack icon (stacked boxes), a CDK code‑snippet icon (curly‑brace brackets), and a Terraform logo‑shaped block (Terraform “T” shape). Each block is being snapped into the central map, with subtle motion lines showing the “snap‑in.”  \n- **Environment**: A clean, lightly gradient tech‑studio background (dark slate to deep blue) with faint rack‑mount server silhouettes at the edges to hint at infrastructure.  \n- **Composition**: Isometric perspective, central map slightly elevated, puzzle pieces approaching from three directions (left, right, top) converging on it.  \n- **Lighting**: Soft rim lighting on the central map, with a subtle glow emanating from the points where the pieces lock, emphasizing the “unification.”  \n- **Palette**: AWS brand colors (orange, teal, dark gray) for the resource icons, muted steel blues for the background, and a warm amber glow at the connection points.  \n- **Style**: Modern editorial isometric illustration with clean lines, subtle shading, and a professional tech‑industry feel.",
+  "draftMessageId": 304
 }

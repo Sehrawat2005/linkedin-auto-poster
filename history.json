@@ -62,10 +62,10 @@
     "51006925",
     "50970920",
     "50993693",
-    "51004066"
+    "51004066",
+    "51008723"
   ],
   "usedTopics": [
-    "Applying the Bitter Lesson to modern cloud development",
     "RayClay: open‑source C framework for desktop, mobile, and web",
     "AWS outage that flew under the radar and resilience lessons",
     "Steve Yegge’s perspective on AI agents reshaping software engineering practices",
@@ -104,7 +104,8 @@
     "Why AWS EFAv5’s 1.6 Tbps per GPU matters for modern HPC workloads",
     "Building a low‑cost, on‑demand VPN using AWS Lambda",
     "Using a read‑only scanner to uncover hidden extended‑support fees across AWS, GCP, and Azure",
-    "Why open‑source FinOps calculators are a must‑have for modern cloud teams"
+    "Why open‑source FinOps calculators are a must‑have for modern cloud teams",
+    "Why Hozo could be the glue for multi‑tool IaC workflows"
   ],
   "usedHashtags": [
     "#devlife",
@@ -131,6 +132,9 @@
     "#awscommunity",
     "#networksecurity",
     "#costoptimization",
-    "#finops"
+    "#finops",
+    "#infrastructureascode",
+    "#awscertified",
+    "#devlife"
   ]
 }
