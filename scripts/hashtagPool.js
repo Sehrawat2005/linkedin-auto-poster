@@ -107,4 +107,11 @@ function formatPoolForPrompt(pools = HASHTAG_POOLS) {
     .join("\n");
 }
 
-module.exports = { HASHTAG_POOLS, formatPoolForPrompt };
+// For a discovery draft, the category is already assigned (forced rotation) -
+// showing only its pool instead of all seven keeps the prompt focused.
+function formatPoolForCategory(category) {
+  const pool = HASHTAG_POOLS[category];
+  return pool ? formatPoolForPrompt({ [category]: pool }) : formatPoolForPrompt();
+}
+
+module.exports = { HASHTAG_POOLS, formatPoolForPrompt, formatPoolForCategory };
