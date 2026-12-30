@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590316,
-  "topic": "How AWS IoT FleetWise pricing impacts startup fleets and cost‑optimization strategies",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS IoT FleetWise pricing, and what a new fleet pays instead",
-  "sourceUrl": "https://datapace.ai/blog/aws-iot-fleetwise-pricing",
-  "sourceObjectId": "51076641",
-  "postText": "𝐂𝐚𝐧 𝐚 𝐬𝐭𝐚𝐫𝐭𝐮𝐩 𝐫𝐞𝐚𝐥𝐥𝐲 𝐚𝐟𝐟𝐨𝐫𝐝 𝐀𝐖𝐒 𝐈𝐨𝐓 𝐅𝐥𝐞𝐞𝐭𝐖𝐢𝐬𝐞?\n\n- The base price starts at $𝟎.𝟏𝟎 𝐩𝐞𝐫 𝐆𝐁 of data ingested, which sounds cheap until you multiply by thousands of vehicles streaming telemetry every second.\n- Bandwidth spikes are common during firmware upgrades; a single rollout can add 𝟏𝟓-𝟐𝟎 𝐆𝐁 per vehicle, turning a modest budget into a surprise invoice.\n- Leveraging edge processing on 𝐀𝐖𝐒 𝐍𝐢𝐭𝐫𝐨 𝐄𝐧𝐜𝐥𝐚𝐯𝐞𝐬 can trim data at source by 70 %, but it adds development overhead and requires careful security design.\n- A hybrid model-sending critical alerts to FleetWise and offloading bulk logs to a 𝐥𝐨𝐰-𝐜𝐨𝐬𝐭 𝐇𝐞𝐭𝐳𝐧𝐞𝐫 storage bucket-cuts monthly spend by up to 𝟒𝟎 % for a 500-vehicle fleet.\n- Finally, set up automated 𝐂𝐨𝐬𝐭 𝐄𝐱𝐩𝐥𝐨𝐫𝐞𝐫 alerts tied to per-vehicle thresholds; catching a runaway data stream early saves thousands.\n\nWhat tricks have you used to tame IoT data costs at scale?\n\n#aws\n#cloudcomputing\n#cloudnative\n#iot\n#costoptimization\n#awscommunity",
-  "imagePrompt": "**Visual concept:**  \n\nA premium 3D illustration centered on a sleek, semi‑transparent AWS Nitro Enclave module (shown as a hardened silicon chip with a metal‑cased enclosure and a glowing “secure” padlock icon) mounted on a realistic vehicle telematics unit. The unit is installed inside a modern electric delivery van’s dashboard, with tiny data‑stream ribbons (blue‑green fibers) flowing from the vehicle’s sensors into the Enclave, then splitting: 70 % of the ribbons are sliced away by a stylized edge‑processing blade, while the remainder passes through a glowing funnel labeled “FleetWise”. From the funnel, a clean data pipe leads to a stylized AWS Cloud icon, then to a low‑cost Hadoop storage cylinder (metal drum with a simple “Hadoop” label). In the background, a faint grid of road maps shows many identical vans, indicating scale. Perspective is slightly angled from above, highlighting the Enclave and data flow. Soft, cool lighting with subtle reflections on metal surfaces, palette of deep blues, teal greens, and muted grays with amber highlights on the Enclave lock. Style: photorealistic technical architecture visualization.",
-  "draftMessageId": 309
+  "status": "idle",
+  "telegramOffset": 249590317,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
