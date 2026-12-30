@@ -1,5 +1,5 @@
 const { searchStories } = require("./hackerNews");
-const { formatPoolForPrompt } = require("./hashtagPool");
+const { formatPoolForCategory } = require("./hashtagPool");
 
 const GROQ_MODEL = "openai/gpt-oss-120b";
 
@@ -14,9 +14,15 @@ const NICHE_CATEGORIES = [
   { category: "digital marketing", query: "digital marketing" },
 ];
 
-async function fetchCandidates(windowSeconds) {
+// requiredCategory restricts the search to just that one category's query -
+// forced category rotation means every other category's candidates would be
+// discarded anyway, so there's no point burning HN API calls fetching them.
+async function fetchCandidates(windowSeconds, requiredCategory) {
   const all = [];
-  for (const { category, query } of NICHE_CATEGORIES) {
+  const categories = requiredCategory
+    ? NICHE_CATEGORIES.filter((c) => c.category === requiredCategory)
+    : NICHE_CATEGORIES;
+  for (const { category, query } of categories) {
     try {
       const hits = await searchStories(query, { windowSeconds, hitsPerPage: 6 });
       for (const hit of hits) all.push({ ...hit, category });
@@ -33,13 +39,18 @@ async function fetchCandidates(windowSeconds) {
   });
 }
 
-// Finds real, recent, not-already-used candidates across the niche. Widens the time
-// window if nothing turns up in the last week - the caller falls back to a
-// self-proposed topic if this still comes back empty.
-async function discoverCandidates(usedObjectIds = []) {
-  let candidates = (await fetchCandidates(7 * 24 * 3600)).filter((c) => !usedObjectIds.includes(c.objectID));
+// Finds real, recent, not-already-used candidates for the assigned category. Widens
+// the time window if nothing turns up in the last week - the caller falls back to a
+// self-proposed topic if this still comes back empty (common for thin categories
+// like serverless/digital marketing, which often have zero recent HN coverage).
+async function discoverCandidates(usedObjectIds = [], requiredCategory) {
+  let candidates = (await fetchCandidates(7 * 24 * 3600, requiredCategory)).filter(
+    (c) => !usedObjectIds.includes(c.objectID)
+  );
   if (candidates.length === 0) {
-    candidates = (await fetchCandidates(30 * 24 * 3600)).filter((c) => !usedObjectIds.includes(c.objectID));
+    candidates = (await fetchCandidates(30 * 24 * 3600, requiredCategory)).filter(
+      (c) => !usedObjectIds.includes(c.objectID)
+    );
   }
   return candidates;
 }
@@ -54,7 +65,7 @@ function extractJson(text) {
   }
 }
 
-async function generateDiscoveredPost({ candidates, usedTopics = [], usedHashtags = [], groqKey }) {
+async function generateDiscoveredPost({ candidates, usedTopics = [], usedHashtags = [], groqKey, requiredCategory }) {
   const hasCandidates = candidates.length > 0;
   const candidateList = candidates
     .slice(0, 12)
@@ -76,20 +87,25 @@ async function generateDiscoveredPost({ candidates, usedTopics = [], usedHashtag
         .join(" ")}`
     : "";
 
-  const hashtagPoolBlock = `\n\nHashtag pool, by category (broad = high-traffic, niche = more specific/less competition):\n${formatPoolForPrompt()}`;
+  const hashtagPoolBlock = `\n\nHashtag pool for this category (broad = high-traffic, niche = more specific/less competition):\n${formatPoolForCategory(requiredCategory)}`;
 
+  // Category is assigned by the caller's rotation, not chosen by the model - left
+  // to free choice, the model (and the HN candidate pool) kept gravitating back to
+  // AWS since it's the category with the most consistently newsy material, starving
+  // the other six categories out almost entirely.
   const pickInstruction = hasCandidates
-    ? `Here are real, recent headlines relevant to this niche:\n${candidateList}\n\nPick exactly ONE that would make the most interesting, specific LinkedIn post for a technical/marketing audience - something people would actually want to discuss, not generic. Use it as the real-world basis for your post: give your own take, analysis, or practical takeaway. Don't just restate the headline.`
-    : `No fresh relevant headlines were found right now. Instead, come up with ONE specific, non-generic topic in this niche yourself - a practical tip, a common mistake, or a short checklist item. Avoid generic motivational topics.`;
+    ? `Here are real, recent "${requiredCategory}" headlines:\n${candidateList}\n\nPick exactly ONE that would make the most interesting, specific LinkedIn post for a technical/marketing audience - something people would actually want to discuss, not generic. Use it as the real-world basis for your post: give your own take, analysis, or practical takeaway. Don't just restate the headline.`
+    : `No fresh "${requiredCategory}" headlines were found right now. Instead, come up with ONE specific, non-generic topic in this exact category yourself - a practical tip, a common mistake, or a short checklist item. Avoid generic motivational topics, and don't drift into a different category just because it has more news right now.`;
 
   const prompt = `You write LinkedIn posts for someone whose niche is: software development, website development, AWS, cloud computing, and digital marketing services.
+
+Your assigned category for this specific post is: "${requiredCategory}". The post must be about this category - do not substitute a different one even if it has more interesting material available right now.
 
 ${pickInstruction}${avoidBlock}${hashtagPoolBlock}${hashtagAvoidBlock}
 
 Respond with ONLY a JSON object (no markdown fences, no extra commentary) with exactly these keys:
 {
   "topic": "a short description of the specific topic/angle you chose",
-  "category": "one short category keyword, e.g. AWS, cloud computing, web security, web development, digital marketing",
   "sourceIndex": the integer number from the list above you chose, or null if you came up with your own topic,
   "post": "the full LinkedIn post text"
 }
@@ -155,7 +171,7 @@ The "post" value must follow this structure:
 
   return {
     topic: parsed.topic,
-    category: parsed.category || (chosen && chosen.category) || null,
+    category: requiredCategory,
     sourceTitle: chosen ? chosen.title : null,
     sourceUrl: chosen ? chosen.url : null,
     sourceObjectId: chosen ? chosen.objectID : null,
@@ -163,4 +179,4 @@ The "post" value must follow this structure:
   };
 }
 
-module.exports = { discoverCandidates, generateDiscoveredPost };
+module.exports = { NICHE_CATEGORIES, discoverCandidates, generateDiscoveredPost };

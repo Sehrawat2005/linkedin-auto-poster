@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const { generatePost } = require("./generatePost");
 const { getTrendingContext } = require("./fetchTrendingContext");
-const { discoverCandidates, generateDiscoveredPost } = require("./discoverTopic");
+const { NICHE_CATEGORIES, discoverCandidates, generateDiscoveredPost } = require("./discoverTopic");
 const { sendDraftForReview } = require("./sendDraft");
 
 const PENDING_PATH = path.join(__dirname, "..", "pending.json");
@@ -20,7 +20,7 @@ function extractHashtags(postText) {
   return (lastLine.match(/#[a-z0-9_]+/gi) || []).map((h) => h.toLowerCase());
 }
 
-function recordHistory({ topic, sourceObjectId, postText }) {
+function recordHistory({ topic, sourceObjectId, postText, nextCategoryRotationIndex }) {
   const history = loadHistory();
   if (sourceObjectId) {
     history.usedObjectIds = [...(history.usedObjectIds || []), sourceObjectId].slice(-100);
@@ -30,25 +30,42 @@ function recordHistory({ topic, sourceObjectId, postText }) {
   if (newHashtags.length) {
     history.usedHashtags = [...(history.usedHashtags || []), ...newHashtags].slice(-60);
   }
+  if (nextCategoryRotationIndex !== undefined) {
+    history.categoryRotationIndex = nextCategoryRotationIndex;
+  }
   fs.writeFileSync(HISTORY_PATH, JSON.stringify(history, null, 2) + "\n");
 }
 
 async function generateDiscoveryDraft({ groqKey, pollinationsKey, botToken, chatId, pending }) {
   const history = loadHistory();
-  const candidates = await discoverCandidates(history.usedObjectIds || []);
+
+  // Category is forced via strict round-robin rather than left to the model's free
+  // choice - left free, both the model and the HN candidate pool kept favoring AWS
+  // (the category with the most consistently newsy material), starving the other
+  // six categories out almost entirely.
+  const rotationIndex = history.categoryRotationIndex || 0;
+  const requiredCategory = NICHE_CATEGORIES[rotationIndex % NICHE_CATEGORIES.length].category;
+
+  const candidates = await discoverCandidates(history.usedObjectIds || [], requiredCategory);
   const result = await generateDiscoveredPost({
     candidates,
     usedTopics: history.usedTopics || [],
     usedHashtags: history.usedHashtags || [],
     groqKey,
+    requiredCategory,
   });
 
   console.log(
-    `Discovered topic: "${result.topic}"${result.sourceTitle ? ` (from: ${result.sourceTitle})` : " (self-proposed)"}`
+    `Discovered topic: "${result.topic}" in category "${requiredCategory}"${result.sourceTitle ? ` (from: ${result.sourceTitle})` : " (self-proposed)"}`
   );
 
   await sendDraftForReview({ ...result, source: "discovery", botToken, chatId, pending, groqKey, pollinationsKey });
-  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, postText: result.postText });
+  recordHistory({
+    topic: result.topic,
+    sourceObjectId: result.sourceObjectId,
+    postText: result.postText,
+    nextCategoryRotationIndex: (rotationIndex + 1) % NICHE_CATEGORIES.length,
+  });
 }
 
 async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, chatId, pending }) {
