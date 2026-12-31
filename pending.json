@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 249590317,
-  "topic": "Impact of AWS ending discounts on new AI reservations and cost‑optimization strategies",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS Ends Discounts on New AI Reservations",
-  "sourceUrl": "https://hissingkitty.com/news/aws-ends-discounts-on-new-ai-reservations",
-  "sourceObjectId": "51117453",
-  "postText": "𝐀𝐖𝐒 𝐣𝐮𝐬𝐭 𝐩𝐮𝐥𝐥𝐞𝐝 𝐭𝐡𝐞 𝐩𝐥𝐮𝐠 𝐨𝐧 𝐀𝐈 𝐫𝐞𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐝𝐢𝐬𝐜𝐨𝐮𝐧𝐭𝐬 - 𝐚𝐫𝐞 𝐲𝐨𝐮 𝐫𝐞𝐚𝐝𝐲?\n\n- The sudden price hike hits 𝐧𝐞𝐰 𝐀𝐈-𝐨𝐩𝐭𝐢𝐦𝐢𝐳𝐞𝐝 𝐄𝐂𝟐 𝐢𝐧𝐬𝐭𝐚𝐧𝐜𝐞𝐬 hard, especially for teams that relied on the 20% discount to justify large-scale inference workloads.\n\n- For startups, this means re-evaluating whether spot instances or 𝐒𝐚𝐯𝐢𝐧𝐠𝐬 𝐏𝐥𝐚𝐧𝐬 can offset the loss; spot can drop to 10-15% of on-demand but comes with interruption risk.\n\n- Enterprises with predictable AI demand should model their 𝐬𝐭𝐞𝐚𝐝𝐲-𝐬𝐭𝐚𝐭𝐞 𝐯𝐬 𝐛𝐮𝐫𝐬𝐭 usage. A modest shift to 𝐀𝐖𝐒 𝐒𝐚𝐯𝐢𝐧𝐠𝐬 𝐏𝐥𝐚𝐧𝐬 for the baseline can recoup up to 30% of the lost discount over a year.\n\n- Don’t overlook 𝐫𝐞𝐠𝐢𝐨𝐧-𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐩𝐫𝐢𝐜𝐢𝐧𝐠 - some regions still offer promotional credits for AI services, which can be combined with Savings Plans for a layered cost-control approach.\n\n- Finally, consider a 𝐦𝐮𝐥𝐭𝐢-𝐜𝐥𝐨𝐮𝐝 𝐡𝐞𝐝𝐠𝐞. Running a fraction of inference on GCP or Azure, where AI-specific discounts remain, can smooth out cost volatility and prevent vendor lock-in.\n\nWhat’s your plan to keep AI budgets in check after this change?\n\n#cloudcomputing\n#awscloudpractitioner\n#costoptimization\n#cloudnative\n#infrastructureascode\n#awscommunity",
-  "imagePrompt": "A premium 3D illustration centered on an AWS EC2 instance rack rendered as a stack of realistic metal server blades, each blade labeled with a subtle “AI” badge. One blade is highlighted in bright amber, its price tag flipping from “‑20%” to “+0%” to symbolize the removed discount. Beside the rack, a sleek dashboard hologram shows three panels: a descending “Spot” price curve, a Savings‑Plan meter filling to 30%, and a multi‑cloud globe with tiny GCP and Azure icons linked by thin data lines. The scene is set in a modern data‑center aisle with cool‑blue ambient lighting, warm amber highlights on the focal blade, and a muted gray‑steel palette. Perspective is slightly angled from lower left, drawing the eye from the rack to the holographic controls, conveying cost‑optimization decisions for AI workloads.",
-  "draftMessageId": 314
+  "status": "idle",
+  "telegramOffset": 249590318,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
