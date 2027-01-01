@@ -65,10 +65,10 @@
     "51004066",
     "51008723",
     "51076641",
-    "51117453"
+    "51117453",
+    "51102621"
   ],
   "usedTopics": [
-    "Testing Terraform locally with an AWS emulator to speed up CI and save money",
     "using Brickie sandboxes to isolate dev work in AWS",
     "Trainium2 slashes ML training costs by 50% vs Nvidia H200",
     "Lessons from the US Air Force cloud breach on IAM and zero‑trust",
@@ -107,7 +107,8 @@
     "How AWS IoT FleetWise pricing impacts startup fleets and cost‑optimization strategies",
     "Impact of AWS ending discounts on new AI reservations and cost‑optimization strategies",
     "New year 2027",
-    "New year 2027"
+    "New year 2027",
+    "Decentralized dev environments: giving each git branch its own cloud VM"
   ],
   "usedHashtags": [
     "#devlife",
@@ -141,7 +142,8 @@
     "#awscommunity",
     "#awscommunity",
     "#edgecomputing",
-    "#technology"
+    "#technology",
+    "#edgecomputing"
   ],
-  "categoryRotationIndex": 1
+  "categoryRotationIndex": 2
 }

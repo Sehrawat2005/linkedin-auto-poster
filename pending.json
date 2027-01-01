@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 249590321,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Decentralized dev environments: giving each git branch its own cloud VM",
+  "category": "cloud computing",
+  "source": "discovery",
+  "sourceTitle": "Show HN: Homemade, every branch gets its own cloud computer",
+  "sourceUrl": "https://www.homemade.dev/",
+  "sourceObjectId": "51102621",
+  "postText": "𝐖𝐡𝐚𝐭 𝐢𝐟 𝐞𝐯𝐞𝐫𝐲 𝐟𝐞𝐚𝐭𝐮𝐫𝐞 𝐛𝐫𝐚𝐧𝐜𝐡 𝐥𝐢𝐯𝐞𝐝 𝐨𝐧 𝐢𝐭𝐬 𝐨𝐰𝐧 𝐜𝐥𝐨𝐮𝐝 𝐜𝐨𝐦𝐩𝐮𝐭𝐞𝐫?\n\n- Imagine spinning up a 𝐝𝐞𝐝𝐢𝐜𝐚𝐭𝐞𝐝 𝐕𝐌 𝐩𝐞𝐫 𝐛𝐫𝐚𝐧𝐜𝐡 in seconds, eliminating the \"it works on my machine\" nightmare. The prototype uses lightweight containers on AWS Spot instances, costing under $0.01 per hour.\n\n- Isolation means you can test risky changes, database migrations, or new dependencies without polluting shared dev clusters. When the PR merges, the VM is terminated automatically, cleaning up resources and preventing drift.\n\n- Because each VM mirrors production OS and cloud services, you catch infra-as-code bugs early. The author reported a 𝟑𝟎% 𝐫𝐞𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐢𝐧 𝐢𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧 𝐟𝐚𝐢𝐥𝐮𝐫𝐞𝐬 after adopting the pattern for a 12-member team.\n\n- The downside? Managing dozens of short-lived instances adds orchestration overhead. A simple Terraform module and a GitHub Action can automate the lifecycle, but you need clear naming conventions and cost alerts.\n\n- Bottom line: branch-scoped cloud compute turns your CI pipeline into a true \"live\" environment, speeding feedback loops and boosting confidence in releases.\n\nWhat’s your experience with per-branch cloud sandboxes?\n\n#cloudcomputing\n#multicloud\n#cloudnative\n#cloudmigration\n#cloudarchitecture\n#edgecomputing",
+  "imagePrompt": "**Visual Concept (50‑80 words):**  \n\nA sleek, isometric illustration of a branching git tree rendered as metallic circuit branches. Each git branch tip terminates in a small, realistic cloud‑shaped VM server rack (miniature data‑center unit) with glowing indicator LEDs, hovering above a stylized AWS “Spot” lightning bolt icon. The racks are semi‑transparent, showing internal blades and a tiny “Terraform” logo on a control panel. Soft, cool‑blue lighting casts subtle shadows, with a clean, tech‑neutral palette (blues, grays, white accents). The perspective looks down from slightly above, emphasizing the isolation of each branch‑bound VM. The style is premium 3D isometric illustration with crisp details and subtle depth.",
+  "draftMessageId": 329
 }
