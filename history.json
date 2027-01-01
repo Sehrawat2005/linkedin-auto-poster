@@ -68,7 +68,6 @@
     "51117453"
   ],
   "usedTopics": [
-    "Cost pitfalls of serving LLMs with AWS Lambda",
     "Testing Terraform locally with an AWS emulator to speed up CI and save money",
     "using Brickie sandboxes to isolate dev work in AWS",
     "Trainium2 slashes ML training costs by 50% vs Nvidia H200",
@@ -107,6 +106,7 @@
     "Why Hozo could be the glue for multi‑tool IaC workflows",
     "How AWS IoT FleetWise pricing impacts startup fleets and cost‑optimization strategies",
     "Impact of AWS ending discounts on new AI reservations and cost‑optimization strategies",
+    "New year 2027",
     "New year 2027"
   ],
   "usedHashtags": [
@@ -140,7 +140,8 @@
     "#devlife",
     "#awscommunity",
     "#awscommunity",
-    "#edgecomputing"
+    "#edgecomputing",
+    "#technology"
   ],
   "categoryRotationIndex": 1
 }
