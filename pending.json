@@ -1,13 +1,13 @@
 {
-  "status": "idle",
-  "telegramOffset": 249590318,
-  "topic": null,
+  "status": "awaiting_review",
+  "telegramOffset": 249590319,
+  "topic": "New year 2027",
   "category": null,
-  "source": null,
+  "source": "custom",
   "sourceTitle": null,
   "sourceUrl": null,
   "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "postText": "𝟐𝟎𝟐𝟕 𝐟𝐞𝐞𝐥𝐬 𝐥𝐢𝐤𝐞 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐰𝐞 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐝 𝐢𝐧 𝟐𝟎𝟐𝟎\n\n- I just tried the 𝐌𝐢𝐝𝐧𝐢𝐠𝐡𝐭 𝐂𝐥𝐨𝐜𝐤 𝟐𝟎𝟐𝟕 puzzle on HN - a clever reminder that even our holiday traditions can get a tech twist. It’s a fun way to keep the brain sharp while waiting for the new year’s first deployment.\n\n- The 𝐍𝐞𝐰 𝐘𝐞𝐚𝐫 𝐃𝐞𝐚𝐥𝐬 𝟐𝟎𝟐𝟕 collection shows how quickly AI-driven SaaS pricing is evolving. I snagged a 30% discount on a serverless analytics platform that now runs my batch jobs on 𝐀𝐖𝐒 𝐋𝐚𝐦𝐛𝐝𝐚 at a fraction of the old EC2 cost.\n\n- On the engineering front, the hype around the pre-Singularity “Happy New Year 2027” post reminded me that many teams are already experimenting with 𝐞𝐝𝐠𝐞 𝐜𝐨𝐦𝐩𝐮𝐭𝐢𝐧𝐠 to shave milliseconds off latency for global users.\n\n- For anyone still on the migration journey, consider a hybrid-cloud approach this year. Pairing on-prem storage with a 𝐦𝐮𝐥𝐭𝐢𝐜𝐥𝐨𝐮𝐝 strategy helped my team cut backup windows by 40% and improve resilience.\n\nWhat tech trend are you betting on to make 2027 your most productive year yet?\n\n#cloudcomputing  \n#cloudnative  \n#multicloud  \n#awslambda  \n#serverlessarchitecture  \n#edgecomputing",
+  "imagePrompt": "Central message: 2027 is arriving with cutting‑edge, cost‑saving cloud trends—serverless AI‑driven SaaS pricing, edge computing latency gains, and hybrid‑multicloud strategies—so engineers should adopt these technologies now.\n\nSpecific technology: AWS Lambda serverless compute (functions as code), edge computing nodes, and hybrid‑multicloud storage—concrete, recognizable cloud infrastructure components.\n\n**Visual concept (premium 3D illustration):**  \nA sleek, semi‑transparent data center aisle rendered in photorealistic 3D. In the foreground, a glowing AWS Lambda icon (the stylized “λ” symbol) materializes as a small, illuminated server blade slotting into a rack, with code snippets faintly scrolling on its surface. To the right, a compact edge‑node box (rugged metal case with antennae) sits on a globe‑like platform, emitting thin blue data streams toward distant user icons around the world map projected behind it. Behind the aisle, a transparent wall reveals an on‑prem storage array linked by glowing fiber cables to a floating multicloud hub composed of three distinct cloud silhouettes (AWS, Azure, GCP) each with subtle brand‑colored edges. The scene is lit with cool bluish‑white key light from the data streams, warm amber spill from the rack LEDs, and a subtle HDRI sky backdrop. Color palette: AWS orange accent, edge‑node teal, multicloud pastel blues, and neutral steel grays. Style: high‑detail cinematic technology artwork with depth‑of‑field focusing on the Lambda blade, emphasizing serverless, edge, and hybrid‑multicloud synergy.",
+  "draftMessageId": 321
 }

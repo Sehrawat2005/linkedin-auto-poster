@@ -68,7 +68,6 @@
     "51117453"
   ],
   "usedTopics": [
-    "Steve Yegge’s perspective on AI agents reshaping software engineering practices",
     "Cost pitfalls of serving LLMs with AWS Lambda",
     "Testing Terraform locally with an AWS emulator to speed up CI and save money",
     "using Brickie sandboxes to isolate dev work in AWS",
@@ -107,7 +106,8 @@
     "Why open‑source FinOps calculators are a must‑have for modern cloud teams",
     "Why Hozo could be the glue for multi‑tool IaC workflows",
     "How AWS IoT FleetWise pricing impacts startup fleets and cost‑optimization strategies",
-    "Impact of AWS ending discounts on new AI reservations and cost‑optimization strategies"
+    "Impact of AWS ending discounts on new AI reservations and cost‑optimization strategies",
+    "New year 2027"
   ],
   "usedHashtags": [
     "#devlife",
@@ -139,7 +139,8 @@
     "#awscertified",
     "#devlife",
     "#awscommunity",
-    "#awscommunity"
+    "#awscommunity",
+    "#edgecomputing"
   ],
   "categoryRotationIndex": 1
 }
